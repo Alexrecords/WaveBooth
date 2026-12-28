@@ -1,6 +1,6 @@
 {
- "version": "0.2.1",
- "file": "StudioLabs-Update-0.2.1.exe",
- "sha256": "9be9e820a23bca3b3d381eec28bb777a652a94d070820152f2ce0d3868b27634",
- "notes": "The update address is now built in."
+ "version": "0.2.2",
+ "file": "StudioLabs-Update-0.2.2.exe",
+ "sha256": "91ebed788ed23989af81f96c345e22607ff817dddf174f53a69002aca087cce6",
+ "notes": "New Free move button. Clips snap into place again unless it is on."
 }
