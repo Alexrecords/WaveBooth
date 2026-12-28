@@ -8,7 +8,7 @@ StudioLabs is a free music studio for Windows. Drag in a beat, record vocals wit
 2. Windows may warn you because the app is not code-signed. Click **More info**, then **Run anyway**.
 3. StudioLabs checks this page when it opens and shows an **Update** button when there is a new version.
 
-The other files here are for the in-app updater. You do not need to download them.
+The `StudioLabs-Update` file and `latest.json` are for the in-app updater. You do not need to download them. Earlier updates are in [old-versions](old-versions).
 
 ---
 FL Studio is a trademark of Image-Line. StudioLabs is not affiliated with Image-Line or NoiseAsh.
