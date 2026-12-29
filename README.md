@@ -27,7 +27,44 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 
 ## 🆕 What's new
 
-### 🔥 0.6.2
+### 🌊 0.7.0
+🌊 **The app is now called Wavebooth.** New look, a much faster Splitter and a mic level bar.
+
+**New name and look**
+- 🌊 New name everywhere: the app, the installer, the updates and the files it makes
+- 🎨 New logo, and blue colors in the whole app
+- 🖼️ The desktop, Start Menu, taskbar and song file icons switch to the new logo when you update
+- 💾 New songs are saved as `.wavebooth` files. Your old songs, settings and recordings keep working
+- 🔄 From now on every update file is called `Wavebooth-Update`
+
+**Recording**
+- 📶 Input level bar in the voice panel. Click it to see if your mic is too quiet, good or too loud before you record
+
+**Faster Splitter**
+- ⚡ Splitting is much faster. On a PC with a 4 GB graphics card, a whole song on Best took about a minute and a half. 11 seconds of music take 2.3 seconds there, and it was about 25
+- 🎮 It uses your graphics card now. The first split checks once that the card gives the same answer as the processor and is quicker
+- 🧠 No usable card? The processor does it, about 2 to 3 times faster than before
+- 🛟 If the card crashes, gives a wrong answer or slows down, the processor finishes the job
+- 📦 The first split downloads the new engine once (21 MB). It is checked before every use
+- 🔍 On a graphics card, Best rounds its numbers so it fits in 4 GB. In our test the difference was 45 dB or more below each part
+- 🔒 The engine's usage reports to Microsoft are switched off, and your song never leaves your computer
+- 🎚️ Split tracks keep the volume line you drew on the original
+- ⏳ The time left is closer to the truth
+
+**Clearer names** (the sound is the same, and old songs open as before)
+- 🏷️ Effects: 7-Band EQ, 3-Band Compressor, Plain Compressor, Studio Reverb, Filtered Delay, Soft Clipper, One-Knob Enhancer, Threshold Distortion, Far & Room and Vocal Polish
+- 💿 Mastering presets: Balanced, Loud, Bright, Warm, Gentle, Wide, Open and Bassy
+- 🎯 The key button in the voice panel is called **Pitch Tune to key**
+- 🔤 The effect list is sorted from A to Z
+
+**Fine print**
+- 📜 Terms, privacy and licenses are in the app now. Open the menu and click **About**. The installer shows the terms too
+- 🙏 Added credits for LAME, ONNX Runtime and DirectML
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.6.2
 🐛 **A bug fix update.** We checked the whole app and fixed what we found.
 
 - 💾 Moving only a fader or pan now counts as a change, so closing asks you to save
@@ -42,31 +79,28 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 - ⌨️ Changing keyboard shortcuts works
 - 👆 Tap tempo has its own window with a Tap button
 - ⏱️ Metronome and count-in are right in 6/8 and 7/8
-- 🎚️ Distortion, and Compressor with Mix below 100%, no longer hollow out the sound. Same for the Tape, Fire and Punch masters
+- 🎚️ Distortion, and Compressor with Mix below 100%, no longer hollow out the sound. Same for the Warm, Loud and Bassy masters
 - 🔊 Bounce no longer applies the master effects and volume twice, and Auto balance ignores the master volume
-- 🔉 Vocal Finalizer: Body or Brightness below zero no longer booms
+- 🔉 Vocal Polish: Body or Brightness below zero no longer booms
 - ✂️ Restore original works on split and trimmed clips, and changing takes keeps a trimmed clip in time
 - 📥 32-bit float AIFF files no longer import as noise, and AIFF types we can't read show a message
 - 🎛️ Saved effect presets remember which effects are off
 - 🔁 Autosave of a big song waits until playback stops
 - ⚠️ Failed exports show a message
-- 👂 Songs that use Distortion, a Compressor with Mix below 100%, or the Tape, Fire or Punch masters can sound a bit fuller after this update
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
+- 👂 Songs that use Distortion, a Compressor with Mix below 100%, or the Warm, Loud or Bassy masters can sound a bit fuller after this update
 
 ### 0.6.1
 - 🎛️ **Import FL preset now reads three more plugins:** Panagement 2, Fruity Fast Dist and Finisher NEO
-- 🌌 **New effect: Far & Room (Panagement style).** Move a sound near or far, pan it, and pick from five rooms: Dark, Concrete, Wood, Heaven and Cave
-- 🔥 **New effect: FL Fast Dist.** Distortion with types A and B, tuned against real FL Studio renders
+- 🌌 **New effect: Far & Room.** Move a sound near or far, pan it, and pick from five rooms: Dark, Concrete, Wood, Heaven and Cave
+- 🔥 **New effect: Threshold Distortion.** Distortion with types A and B
 - 🎸 **New effect: Dual Amp Finisher.** Our own two-amp effect with drive and room sound
 - 🔄 If a preset uses Finisher NEO, Dual Amp Finisher takes its place, turned on or off as the preset had it, with the preset's knob settings. It is our own effect, so it does not sound the same as NEO
-- ✨ **Soundgoodizer modes A, B and C now each have their own sound,** tuned against FL Studio. Before, they all sounded like mode D
+- ✨ **One-Knob Enhancer modes A, B and C now each have their own sound.** Before, they all sounded like mode D
 - 💬 The import message tells you when a plugin was swapped for one of ours
 - 📋 It also lists any Panagement settings that could not be copied, like tilt, LFO and delay
 - 🔁 Import your presets again to get the new effects
-- 👂 Songs that already use Soundgoodizer A, B or C will sound different after this update
-- ⚠️ Known issue: Soundgoodizer mode D can be about 1 dB too loud around half amount
+- 👂 Songs that already use One-Knob Enhancer A, B or C will sound different after this update
+- ⚠️ Known issue: One-Knob Enhancer mode D can be about 1 dB too loud around half amount
 
 ### 0.6.0
 - ✂️ **New: Splitter.** Pull a song apart into **vocals + beat**, or **vocals, drums, bass and everything else**
@@ -97,12 +131,12 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 - ⚡ You can update without saving when your project has no clips in it
 
 ### 0.4.0
-- 🎤 Presets that use Vocal Finalizer now closely match the real plugin's tone and volume
+- 🎤 Presets that use Vocal Finalizer have a new, closer tone and volume
 - ↔️ Fixed: Width no longer adds an echo to vocals
 - 🔁 Import your presets again to get the new sound
 
 ### 0.3.0
-- 🎛️ FL Studio presets sound much closer to the real thing: EQ, multiband compressor, reverb, delay, soft clipper and Soundgoodizer
+- 🎛️ Imported FL Studio presets sound much closer: EQ, multiband compressor, reverb, delay, soft clipper and enhancer
 - 🐛 Fixed: effects could be missing their settings at the start of an export
 
 ### 0.2.2
@@ -119,7 +153,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 </details>
 
 ---
-📦 The Wavebooth update file, `latest.json` and the `models` folder are for the app itself. You do not need to download them. Earlier updates are in [old-versions](old-versions).
+📦 The update files, `update.json`, `latest.json` and the `models` folder are for the app itself. You do not need to download them. One update file keeps an old name, because older copies of the app only look for that one. Earlier updates are in [old-versions](old-versions).
 
 ---
 <sub>**Wavebooth terms and privacy** · Last updated December 29, 2026</sub>
@@ -132,11 +166,11 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 
 <sub>**No guarantee.** Wavebooth is provided as it is, without any warranty. It may have bugs, and it may not suit every use. Save often and keep backups of anything important. As far as the law allows, the makers of Wavebooth are not responsible for lost work, lost money or other damage that comes from using the app or not being able to use it. Some places don’t allow these limits, so parts of this section may not apply to you.</sub>
 
-<sub>**Privacy.** There is no account, and Wavebooth does not collect your name, email, songs or usage. Your songs, recordings and projects stay on your computer. The Splitter also runs on your computer. The microphone is used when you record, monitor your voice or use the tuner, and for a moment when Settings lists your devices. The app goes online for two things: checking for updates each time it starts and installing them if you say yes, and downloading the Splitter the first time you use it. Those downloads come from GitHub. Like any website, GitHub can see your internet address. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) covers that. If you uninstall Wavebooth, your songs, settings and unsaved recordings stay on your computer until you delete them.</sub>
+<sub>**Privacy.** There is no account, and Wavebooth does not collect your name, email, songs or usage. Your songs, recordings and projects stay on your computer. The Splitter also runs on your computer. On a graphics card it uses Microsoft’s DirectML, which may send diagnostic data to Microsoft depending on your Windows settings. The microphone is used when you record, monitor your voice, test your input level or use the tuner, and for a moment when Settings lists your devices. The app goes online for two things: checking for updates each time it starts and installing them if you say yes, and downloading the Splitter the first time you use it. Those downloads come from GitHub. Like any website, GitHub can see your internet address. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) covers that. If you uninstall Wavebooth, your songs, settings and unsaved recordings stay on your computer until you delete them.</sub>
 
 <sub>**Other companies’ names.** FL Studio is a trademark of Image-Line, and Auto-Tune is a trademark of Antares. Panagement is by Auburn Sounds and Finisher NEO is by UJAM. Other product names belong to their owners. Wavebooth is independent and is not made, approved or supported by any of these companies or by NoiseAsh. Effects loaded from FL Studio presets are our own versions and may sound different from the originals.</sub>
 
-<sub>**Credits.** Wavebooth is built on Electron and Chromium. It includes lamejs (LGPL-3.0) for MP3 export, based on [LAME](https://lame.sourceforge.io), with [source code here](https://github.com/shijinyu/lamejs). It also includes fflate (MIT), ONNX Runtime (MIT) and [SCNet](https://github.com/starrytong/SCNet) by starrytong (MIT). Their licenses come with the app.</sub>
+<sub>**Credits.** Wavebooth is built on Electron and Chromium. It includes lamejs (LGPL-3.0) for MP3 export, based on [LAME](https://lame.sourceforge.io), with [source code here](https://github.com/shijinyu/lamejs). It also includes fflate (MIT) and [SCNet](https://github.com/starrytong/SCNet) by starrytong (MIT). The Splitter runs on ONNX Runtime (MIT) and, on graphics cards, Microsoft DirectML. Their licenses come with the app.</sub>
 
 <sub>**Changes.** These terms can change when the app changes. The newest version is always on this page, with its date at the top.</sub>
 
