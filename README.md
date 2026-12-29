@@ -27,7 +27,35 @@ StudioLabs is a free music studio for Windows. Drag in a beat, record vocals, pr
 
 ## 🆕 What's new
 
-### 🔥 0.6.1
+### 🔥 0.6.2
+🐛 **A bug fix update.** We checked the whole app and fixed what we found.
+
+- 💾 Moving only a fader or pan now counts as a change, so closing asks you to save
+- 💾 A nearly full disk no longer skips the save question, calls a good save failed, or blocks recording without a message
+- 🗑️ A song you chose not to save is no longer offered as "Recover your work?"
+- 📁 Opening a .bak backup no longer saves over it
+- 🎙️ The mic is let go when you turn monitoring off, undo it, or delete the track
+- ⏺️ Deleting the track or opening another song while recording no longer loses the take, and loop can't be switched on mid-recording
+- 🥁 Recording drums over a drum clip no longer doubles the hits
+- 🎹 Held notes no longer hang when you click another track, and Octave moves in whole octaves
+- 🎼 The piano roll draws in very long songs and at high zoom, and its Delete never removes the whole clip
+- ⌨️ Changing keyboard shortcuts works
+- 👆 Tap tempo has its own window with a Tap button
+- ⏱️ Metronome and count-in are right in 6/8 and 7/8
+- 🎚️ Distortion, and Compressor with Mix below 100%, no longer hollow out the sound. Same for the Tape, Fire and Punch masters
+- 🔊 Bounce no longer applies the master effects and volume twice, and Auto balance ignores the master volume
+- 🔉 Vocal Finalizer: Body or Brightness below zero no longer booms
+- ✂️ Restore original works on split and trimmed clips, and changing takes keeps a trimmed clip in time
+- 📥 32-bit float AIFF files no longer import as noise, and AIFF types we can't read show a message
+- 🎛️ Saved effect presets remember which effects are off
+- 🔁 Autosave of a big song waits until playback stops
+- ⚠️ Failed exports show a message
+- 👂 Songs that use Distortion, a Compressor with Mix below 100%, or the Tape, Fire or Punch masters can sound a bit fuller after this update
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.6.1
 - 🎛️ **Import FL preset now reads three more plugins:** Panagement 2, Fruity Fast Dist and Finisher NEO
 - 🌌 **New effect: Far & Room (Panagement style).** Move a sound near or far, pan it, and pick from five rooms: Dark, Concrete, Wood, Heaven and Cave
 - 🔥 **New effect: FL Fast Dist.** Distortion with types A and B, tuned against real FL Studio renders
@@ -39,9 +67,6 @@ StudioLabs is a free music studio for Windows. Drag in a beat, record vocals, pr
 - 🔁 Import your presets again to get the new effects
 - 👂 Songs that already use Soundgoodizer A, B or C will sound different after this update
 - ⚠️ Known issue: Soundgoodizer mode D can be about 1 dB too loud around half amount
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.6.0
 - ✂️ **New: Splitter.** Pull a song apart into **vocals + beat**, or **vocals, drums, bass and everything else**
