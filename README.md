@@ -10,6 +10,9 @@ StudioLabs is a free music studio for Windows. Drag in a beat, record vocals wit
 
 ## What's new
 
+### 0.5.1
+- Fixed: copied clips now paste onto the track you clicked
+
 ### 0.5.0
 - New **Add Track** menu with Voice, Instruments, Drum Machine, Sampler, Guitar and Bass
 - Click a voice clip to open the new voice panel: mic, Pitch Tune, volume, pan and reverb

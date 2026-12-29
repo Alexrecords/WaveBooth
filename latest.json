@@ -1,6 +1,6 @@
 {
- "version": "0.5.0",
- "file": "StudioLabs-Update-0.5.0.exe",
- "sha256": "c224277235df3b72ab2a1a75f254b560b74582534d48cf99b5ec10e784eae6e2",
- "notes": "- New Add Track menu with Voice, Instruments, Drum Machine, Sampler, Guitar and Bass\n- Click a voice clip to open the new voice panel: mic, Pitch Tune, volume, pan and reverb\n- Cleaner right-click menu for clips\n- AutoPitch is now called Pitch Tune"
+ "version": "0.5.1",
+ "file": "StudioLabs-Update-0.5.1.exe",
+ "sha256": "04d81c5ecde12eb6b4e096ff0a531ea51a00c5848a92e8bf5b89e8509c2de506",
+ "notes": "- Fixed: copied clips now paste onto the track you clicked"
 }
