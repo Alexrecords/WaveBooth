@@ -28,7 +28,31 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 
 ## 🆕 What's new
 
-### 🐛 0.8.4
+### 🎓 0.9.0
+🎧 **A tutorial, takes that line up with Bluetooth headphones, and a lot of bug fixes.**
+
+- 🎓 New tutorial. Make a small song in 16 short steps while a card points at the right buttons. It pops up on a new install. Already have Wavebooth? It's in the ☰ menu
+- 🎧 Bluetooth headphones no longer make your takes late. Go to ☰ menu > Settings > **Measure**, once for each pair. Hearing yourself live through Bluetooth is still late
+- 🎤 Takes land in the same spot every time you record
+- 🧲 Right-click a clip, a track or an empty spot and pick **Free move** to drag clips anywhere. Snapping is still on when you open the app
+- 🥁 Copy or drag a drum clip to another drum track and it brings its beat with it
+- 🎩 Closed hats cut off open hats in your exported songs, just like when you play them
+- ⏱️ Tracks with a compressor, Pitch Tune or distortion now sit right on the beat. Old songs can sound a tiny bit tighter
+- 🔁 Drum takes and held notes recorded in a loop come out at their full length
+- 🎹 Quantize no longer makes the last note of a clip disappear
+- 📋 Pasted notes always land inside the clip you're in
+- 🎵 MIDI files come in with all their notes, and land where you drop them
+- ⏪ Restore original brings back the right part of a clip you reversed and cut
+- 👂 Hearing yourself while recording no longer stops working until you restart
+- ↩️ You can undo drawing a loop or turning it on and off
+- 📐 In a small window the tabs at the bottom stay on the screen while a panel is open
+- 🔒 The privacy text now says the mic is also used to measure your headphone delay
+- 🔧 Plus a bunch of smaller fixes
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.8.4
 🐛 **A big bug fix update, and you can cut clips as thin as you want.**
 
 - ✂️ Cut clips as thin as you want. Right-click and hit **Split here**, and it cuts right where you clicked
@@ -45,9 +69,6 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 - 🎵 MIDI files with lots of instruments come in as separate tracks
 - 🥁 Your drum swing is kept when you export MIDI
 - 🔧 Plus a bunch of smaller fixes
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.8.3
 ↩️ **Undo no longer loses your recording.**
@@ -216,7 +237,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 
 <sub>**No guarantee.** Wavebooth is provided as it is, without any warranty. It may have bugs, and it may not suit every use. Save often and keep backups of anything important. As far as the law allows, the makers of Wavebooth are not responsible for lost work, lost money or other damage that comes from using the app or not being able to use it. Some places don’t allow these limits, so parts of this section may not apply to you.</sub>
 
-<sub>**Privacy.** There is no account, and Wavebooth does not collect your name, email, songs or usage. Your songs, recordings and projects stay on your computer. The Splitter also runs on your computer. On a graphics card it uses Microsoft’s DirectML, which may send diagnostic data to Microsoft depending on your Windows settings. The microphone is used when you record, monitor your voice, test your input level or use the tuner, and for a moment when Settings lists your devices. The app goes online for two things: checking for updates each time it starts and installing them if you say yes, and downloading the Splitter the first time you use it. Those downloads come from GitHub. Like any website, GitHub can see your internet address. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) covers that. If you uninstall Wavebooth, your songs, settings and unsaved recordings stay on your computer until you delete them.</sub>
+<sub>**Privacy.** There is no account, and Wavebooth does not collect your name, email, songs or usage. Your songs, recordings and projects stay on your computer. The Splitter also runs on your computer. On a graphics card it uses Microsoft’s DirectML, which may send diagnostic data to Microsoft depending on your Windows settings. The microphone is used when you record, monitor your voice, test your input level, measure your headphone delay or use the tuner, and for a moment when Settings lists your devices. The app goes online for two things: checking for updates each time it starts and installing them if you say yes, and downloading the Splitter the first time you use it. Those downloads come from GitHub. Like any website, GitHub can see your internet address. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) covers that. If you uninstall Wavebooth, your songs, settings and unsaved recordings stay on your computer until you delete them.</sub>
 
 <sub>**Other companies’ names.** FL Studio is a trademark of Image-Line, and Auto-Tune is a trademark of Antares. Panagement is by Auburn Sounds and Finisher NEO is by UJAM. Other product names belong to their owners. Wavebooth is independent and is not made, approved or supported by any of these companies or by NoiseAsh. Effects loaded from FL Studio presets are our own versions and may sound different from the originals.</sub>
 
