@@ -10,6 +10,12 @@ StudioLabs is a free music studio for Windows. Drag in a beat, record vocals wit
 
 ## What's new
 
+### 0.6.0
+- New **Splitter**: right-click a song to split it into vocals and beat, or vocals, drums, bass and everything else
+- It runs on your own computer. The first use downloads 13 MB (Fast) or 45 MB (Best)
+- FL presets: Auto-Tune settings now load into Pitch Tune
+- Splitter model: [SCNet](https://github.com/starrytong/SCNet) by starrytong, MIT License
+
 ### 0.5.1
 - Fixed: copied clips now paste onto the track you clicked
 

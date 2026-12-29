@@ -1,6 +1,6 @@
 {
- "version": "0.5.1",
- "file": "StudioLabs-Update-0.5.1.exe",
- "sha256": "04d81c5ecde12eb6b4e096ff0a531ea51a00c5848a92e8bf5b89e8509c2de506",
- "notes": "- Fixed: copied clips now paste onto the track you clicked"
+ "version": "0.6.0",
+ "file": "StudioLabs-Update-0.6.0.exe",
+ "sha256": "e3edb9f9e969df95a17f15eb9e6b31fe490cebfbe22dc6bc14519a011258ad2e",
+ "notes": "Splitter: right-click a song and split it into vocals and beat, or vocals, drums, bass and everything else. It runs on your own computer.\nFL presets: Auto-Tune settings now carry over into Pitch Tune."
 }
