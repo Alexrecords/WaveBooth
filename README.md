@@ -11,6 +11,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 | | |
 |---|---|
 | 🎤 **Record vocals** | Pitch Tune, reverb, delay and more |
+| 📥 **Bring in a song** | Every track from BandLab or another app, lined up |
 | ✂️ **Split songs** | Pull the vocals, drums or bass out |
 | 🥁 **Make beats** | Drum machine with 14 kits |
 | 🎹 **Play instruments** | 29 built in, with a piano roll |
@@ -27,7 +28,35 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 
 ## 🆕 What's new
 
-### 🌊 0.7.0
+### 📥 0.8.0
+📥 **Bring your songs over from BandLab and other apps.** Drop all the files of a song at once and keep working on it here.
+
+**Bring in a song**
+- 📥 Drop every track of a song at once, as files, a folder or a .zip. Each one lands on its own track, lined up from the start
+- 🧭 New **Bring in a song** button on the start screen and in the menu, with the steps for BandLab
+- 🏷️ Tracks get clean names and come in the right order
+- 🎼 In an empty project, the app listens for the tempo and key and lets you fix them right there
+- 🙋 It tells you what it left out: files it can't read, silent tracks, doubles, and tracks that are already in your song
+- 🔇 If the finished song is in there too, it comes in muted, so you don't hear everything twice
+- ↩️ One undo takes the whole import back
+- 🌗 Silent parts of a clip are dimmed, so you can see where each track plays
+- 🔎 You can zoom out further, and a song you bring in shows from start to end
+
+**Better guesses**
+- 🥁 Detect tempo was right on 419 of our 473 test songs. It was 200 before. The misses were half or double the real tempo
+- 🎹 Detect key was right on 436 of our 522 test songs. It was 360 before
+
+**Saving**
+- 💾 Saving a long song no longer freezes the app, and it uses far less memory
+- 🛟 Autosave runs while a song plays, and only writes what is new
+- 📦 Songs with a lot of silence make smaller files. Older versions can still open them
+- 🧹 Opening another song frees the memory of the one before
+- 💬 If saving fails, the message says why in plain words, and the song file you already had stays whole
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.7.0
 🌊 **The app is now called Wavebooth.** New look, a much faster Splitter and a mic level bar.
 
 **New name and look**
@@ -60,9 +89,6 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 **Fine print**
 - 📜 Terms, privacy and licenses are in the app now. Open the menu and click **About**. The installer shows the terms too
 - 🙏 Added credits for LAME, ONNX Runtime and DirectML
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.6.2
 🐛 **A bug fix update.** We checked the whole app and fixed what we found.
