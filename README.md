@@ -29,182 +29,147 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 ## 🆕 What's new
 
 ### 🐛 0.8.4
-🐛 **A big bug fix update, and thinner splits.** We checked the whole app and fixed what we found.
+🐛 **A big bug fix update, and you can cut clips as thin as you want.**
 
-- ✂️ Split a clip into any size, also a really thin piece. Right-click and **Split here** cuts exactly where you click. It used to jump to the nearest quarter note
-
-**Recording**
-- 🎤 Changing the mic or its channels while you record no longer makes the rest of the take silent. The new choice is used from the next recording
-- 🛑 The idea generator and the Splitter wait until you stop recording. They used to cut the take off
-- 🚪 Closing the window while you record keeps the take and asks if you want to save. Right after a save, it used to close without asking
-- 🛟 Closing the "Unsaved recording found" or "Recover your work?" question without an answer no longer deletes anything, and the buttons say what they do
-- 🔴 Picking a track to record in the mixer lets go of the other one, so your recording lands on the right track
-- 🎧 Monitoring works the same way: the track you pick last is the one you hear
-
-**Undo and playing**
-- ↩️ Ctrl+Z skips steps where nothing changed, like touching a fader or opening Mastering. It used to look like undo did nothing
-- ⌨️ Space plays right after you change the tempo or key
-- 🕐 The clock no longer shows 60 seconds
-- 🎹 With the sustain pedal down, a key you press again keeps sounding when you let go of the pedal
-- ✋ Escape closes menus
-- 🎚️ A knob no longer sticks to the mouse when a drag is interrupted
-
-**Tracks and notes**
-- 🔇 Bouncing or splitting a soloed track no longer makes the whole song silent
-- 🎼 Humanize, Quantize and Split no longer bring back notes you trimmed off
-- 🧼 Noise removal keeps your voice at full level when a recording has few pauses. It could turn it down to about half
-
-**Files**
-- 🎵 MIDI files with every instrument in one track come in as separate tracks
-- 🥁 Drum swing is kept in MIDI exports
-- 📦 Batch mastering keeps both songs when two files have the same name
-- 💾 A failed export no longer leaves a half file on your disk
-- 💬 A file that can't be opened gives a message instead of nothing
-- 📥 Files you drop while the app asks about lost work wait for your answer
-- 🪟 Shortcuts from the Alt menu no longer work behind an open window
-- 📶 The mic level bar starts with one click after you open another song
+- ✂️ Cut clips as thin as you want. Right-click and hit **Split here**, and it cuts right where you clicked
+- 🎤 Switching your mic while recording no longer ruins the take
+- 🔴 Your recording always goes on the track you picked
+- 🚪 Closing the app while recording no longer loses your take
+- 🛟 If the app crashes while you record, closing the message about it no longer deletes your recording
+- ↩️ Ctrl+Z works on the first press. Sometimes it looked like it did nothing
+- ⌨️ Space plays your song right after you change the tempo or key
+- 🧼 Noise removal no longer makes your vocals quieter
+- 🔇 Bouncing or splitting a track that's on solo no longer mutes your whole song
+- 🎼 Notes you cut off stay gone when you use Humanize, Quantize or Split
+- 🎹 The sustain pedal no longer cuts off a note you play again
+- 🎵 MIDI files with lots of instruments come in as separate tracks
+- 🥁 Your drum swing is kept when you export MIDI
+- 🔧 Plus a bunch of smaller fixes
 
 <details>
 <summary><b>🕰️ Older updates</b></summary>
 
 ### 0.8.3
-↩️ **Undo no longer loses your recording.** If you deleted something while recording, Ctrl+Z could throw the recording away.
+↩️ **Undo no longer loses your recording.**
 
-- ↩️ Delete a track or clip while you are recording, then press Ctrl+Z: it comes back and your recording stays
-- ⏺️ Ctrl+Z and Ctrl+Shift+Z now work while you record, for anything you changed since you pressed Record. Before, they did nothing
-- 💬 If there is nothing to undo yet, the app tells you to stop the recording first
-- 🎹 The same goes for notes you record on an instrument
+- ↩️ Deleted something by accident while recording? Ctrl+Z brings it back and keeps your recording. It used to throw the recording away
+- ⏺️ Undo and redo work while you record
 
 ### 0.8.2
-🔊 **The opening animation plays its sounds now.** In 0.8.1 it could stay silent.
+🔊 **The opening animation always has sound now.**
 
-- 🔊 The swooshes, clicks and chord also play when your speakers need a moment to start, or when you picked an output in Settings
-- 🎯 Picture and sound stay together. The animation waits for your speakers, 3 seconds at most
+- 🔊 In 0.8.1 it was silent on some computers
+- 🎯 The sound stays in time with the picture
 
 ### 0.8.1
 🎬 **Wavebooth has an opening animation.** The pieces click together and turn into the logo, with sound.
 
-- 🎬 About 3 seconds: two halves of a wave lock together, squeeze into the logo, and the Wavebooth name clicks on
-- 🔊 Swooshes, clicks and a warm chord that follow the picture. We made every sound ourselves
-- ⏭️ Click or press any key to skip it. That press does nothing else in the app
+- 🎬 It takes about 3 seconds, and your song loads behind it
+- ⏭️ Click or press any key to skip it
 - ♿ It stays off if you turned animation effects off in Windows
-- 🚀 Your song and the start screen are already loading behind it
 
 ### 0.8.0
 📥 **Bring your songs over from BandLab and other apps.** Drop all the files of a song at once and keep working on it here.
 
 **Bring in a song**
-- 📥 Drop every track of a song at once, as files, a folder or a .zip. Each one lands on its own track, lined up from the start
+- 📥 Drop every track of a song at once, as files, a folder or a .zip. Each one gets its own track, and they all line up
 - 🧭 New **Bring in a song** button on the start screen and in the menu, with the steps for BandLab
 - 🏷️ Tracks get clean names and come in the right order
-- 🎼 In an empty project, the app listens for the tempo and key and lets you fix them right there
-- 🙋 It tells you what it left out: files it can't read, silent tracks, doubles, and tracks that are already in your song
+- 🎼 It finds the tempo and key for you, and you can fix them if they're off
+- 🙋 It tells you if a file was left out, and why
 - 🔇 If the finished song is in there too, it comes in muted, so you don't hear everything twice
-- ↩️ One undo takes the whole import back
-- 🌗 Silent parts of a clip are dimmed, so you can see where each track plays
-- 🔎 You can zoom out further, and a song you bring in shows from start to end
+- ↩️ One undo takes it all back
 
-**Better guesses**
-- 🥁 Detect tempo was right on 419 of our 473 test songs. It was 200 before. The misses were half or double the real tempo
-- 🎹 Detect key was right on 436 of our 522 test songs. It was 360 before
-
-**Saving**
-- 💾 Saving a long song no longer freezes the app, and it uses far less memory
-- 🛟 Autosave runs while a song plays, and only writes what is new
-- 📦 Songs with a lot of silence make smaller files. Older versions can still open them
-- 🧹 Opening another song frees the memory of the one before
-- 💬 If saving fails, the message says why in plain words, and the song file you already had stays whole
+**Also new**
+- 🥁 Detect tempo gets it right a lot more often. If it's off, it's usually half or double the real tempo
+- 🎹 Detect key gets it right more often too
+- 💾 Saving a long song no longer freezes the app
+- 🛟 Your song is autosaved while it plays too
+- 📦 Song files with a lot of silence take up less space
+- 🌗 The silent parts of a clip are dimmed, so you can see where each track plays
+- 🔎 You can zoom out further
 
 ### 0.7.0
 🌊 **The app is now called Wavebooth.** New look, a much faster Splitter and a mic level bar.
 
 **New name and look**
-- 🌊 New name everywhere: the app, the installer, the updates and the files it makes
-- 🎨 New logo, and blue colors in the whole app
-- 🖼️ The desktop, Start Menu, taskbar and song file icons switch to the new logo when you update
+- 🌊 New name, new logo and blue colors in the whole app
+- 🖼️ Your desktop, Start Menu and taskbar icons switch to the new logo when you update
 - 💾 New songs are saved as `.wavebooth` files. Your old songs, settings and recordings keep working
-- 🔄 From now on every update file is called `Wavebooth-Update`
 
 **Recording**
-- 📶 Input level bar in the voice panel. Click it to see if your mic is too quiet, good or too loud before you record
+- 📶 New mic level bar in the voice panel. Click it to see if your mic is too quiet, good or too loud before you record
 
 **Faster Splitter**
-- ⚡ Splitting is much faster. On a PC with a 4 GB graphics card, a whole song on Best took about a minute and a half. 11 seconds of music take 2.3 seconds there, and it was about 25
-- 🎮 It uses your graphics card now. The first split checks once that the card gives the same answer as the processor and is quicker
-- 🧠 No usable card? The processor does it, about 2 to 3 times faster than before
-- 🛟 If the card crashes, gives a wrong answer or slows down, the processor finishes the job
-- 📦 The first split downloads the new engine once (21 MB). It is checked before every use
-- 🔍 On a graphics card, Best rounds its numbers so it fits in 4 GB. In our test the difference was 45 dB or more below each part
-- 🔒 The engine's usage reports to Microsoft are switched off, and your song never leaves your computer
-- 🎚️ Split tracks keep the volume line you drew on the original
-- ⏳ The time left is closer to the truth
+- ⚡ Splitting is much faster. A whole song on Best went from about 9 minutes to a minute and a half on our test PC
+- 🎮 It uses your graphics card now. If yours can't do it, your processor does the job, and that is faster than before too
+- 📦 The first split takes a little longer, because it downloads the new Splitter once (21 MB)
+- 🔒 Your song never leaves your computer
+- 🎚️ If you drew volume changes on the original, the split tracks keep them
 
-**Clearer names** (the sound is the same, and old songs open as before)
+**Clearer names** (the sound is the same, and your old songs still open)
 - 🏷️ Effects: 7-Band EQ, 3-Band Compressor, Plain Compressor, Studio Reverb, Filtered Delay, Soft Clipper, One-Knob Enhancer, Threshold Distortion, Far & Room and Vocal Polish
 - 💿 Mastering presets: Balanced, Loud, Bright, Warm, Gentle, Wide, Open and Bassy
 - 🎯 The key button in the voice panel is called **Pitch Tune to key**
-- 🔤 The effect list is sorted from A to Z
 
 **Fine print**
-- 📜 Terms, privacy and licenses are in the app now. Open the menu and click **About**. The installer shows the terms too
-- 🙏 Added credits for LAME, ONNX Runtime and DirectML
+- 📜 Terms, privacy and credits are in the app now. Open the menu and click **About**
 
 ### 0.6.2
 🐛 **A bug fix update.** We checked the whole app and fixed what we found.
 
-- 💾 Moving only a fader or pan now counts as a change, so closing asks you to save
-- 💾 A nearly full disk no longer skips the save question, calls a good save failed, or blocks recording without a message
-- 🗑️ A song you chose not to save is no longer offered as "Recover your work?"
-- 📁 Opening a .bak backup no longer saves over it
-- 🎙️ The mic is let go when you turn monitoring off, undo it, or delete the track
-- ⏺️ Deleting the track or opening another song while recording no longer loses the take, and loop can't be switched on mid-recording
-- 🥁 Recording drums over a drum clip no longer doubles the hits
-- 🎹 Held notes no longer hang when you click another track, and Octave moves in whole octaves
-- 🎼 The piano roll draws in very long songs and at high zoom, and its Delete never removes the whole clip
-- ⌨️ Changing keyboard shortcuts works
+**Recording**
+- ⏺️ You no longer lose your take if you delete the track or open another song while recording
+- 🥁 Recording drums on top of a drum clip no longer plays every hit twice
+- 🎙️ Your mic turns off when you turn monitoring off
+- ⏱️ The metronome and count-in are right in 6/8 and 7/8
+
+**Sound**
+- 🎚️ Distortion, Compressor, and the Warm, Loud and Bassy masters no longer make your sound thin
+- 👂 Songs that use them can sound a bit fuller after this update
+- 🔊 Bouncing a track no longer adds your master effects twice
+- 🔉 Turning down Body or Brightness in Vocal Polish no longer adds a big boom
+- 📥 Some AIFF files used to come in as loud noise. They sound right now
+
+**Saving**
+- 💾 The app asks you to save when you only moved a volume or pan
+- 🗑️ A song you chose not to save no longer comes back as "Recover your work?"
+- 📁 Opening a backup no longer saves over it
+- ⚠️ You get a message when your disk is full or an export fails
+
+**Everything else**
+- 🎹 Notes no longer get stuck when you click another track
+- 🎼 The piano roll works in very long songs and when you zoom in a lot
+- ⌨️ You can change your keyboard shortcuts
 - 👆 Tap tempo has its own window with a Tap button
-- ⏱️ Metronome and count-in are right in 6/8 and 7/8
-- 🎚️ Distortion, and Compressor with Mix below 100%, no longer hollow out the sound. Same for the Warm, Loud and Bassy masters
-- 🔊 Bounce no longer applies the master effects and volume twice, and Auto balance ignores the master volume
-- 🔉 Vocal Polish: Body or Brightness below zero no longer booms
-- ✂️ Restore original works on split and trimmed clips, and changing takes keeps a trimmed clip in time
-- 📥 32-bit float AIFF files no longer import as noise, and AIFF types we can't read show a message
-- 🎛️ Saved effect presets remember which effects are off
-- 🔁 Autosave of a big song waits until playback stops
-- ⚠️ Failed exports show a message
-- 👂 Songs that use Distortion, a Compressor with Mix below 100%, or the Warm, Loud or Bassy masters can sound a bit fuller after this update
+- ✂️ Restore original works on clips you split or trimmed
+- 🎛️ Your saved effect presets remember which effects are off
 
 ### 0.6.1
-- 🎛️ **Import FL preset now reads three more plugins:** Panagement 2, Fruity Fast Dist and Finisher NEO
-- 🌌 **New effect: Far & Room.** Move a sound near or far, pan it, and pick from five rooms: Dark, Concrete, Wood, Heaven and Cave
-- 🔥 **New effect: Threshold Distortion.** Distortion with types A and B
-- 🎸 **New effect: Dual Amp Finisher.** Our own two-amp effect with drive and room sound
-- 🔄 If a preset uses Finisher NEO, Dual Amp Finisher takes its place, turned on or off as the preset had it, with the preset's knob settings. It is our own effect, so it does not sound the same as NEO
-- ✨ **One-Knob Enhancer modes A, B and C now each have their own sound.** Before, they all sounded like mode D
-- 💬 The import message tells you when a plugin was swapped for one of ours
-- 📋 It also lists any Panagement settings that could not be copied, like tilt, LFO and delay
+- 🎛️ **Your FL Studio presets load more plugins:** Panagement 2, Fruity Fast Dist and Finisher NEO
+- 🌌 **New effect: Far & Room.** Move a sound close or far away, pan it, and pick from five rooms: Dark, Concrete, Wood, Heaven and Cave
+- 🔥 **New effect: Threshold Distortion.** Distortion with two types, A and B
+- 🎸 **New effect: Dual Amp Finisher.** Two guitar amps with drive and room sound
+- 🔄 If your preset uses Finisher NEO, you get our Dual Amp Finisher instead. It does not sound the same as NEO
+- 💬 When you import a preset, the app tells you what was swapped and what it could not copy
+- ✨ **One-Knob Enhancer modes A, B and C now each have their own sound.** They all used to sound like mode D
 - 🔁 Import your presets again to get the new effects
 - 👂 Songs that already use One-Knob Enhancer A, B or C will sound different after this update
-- ⚠️ Known issue: One-Knob Enhancer mode D can be about 1 dB too loud around half amount
+- ⚠️ Known issue: One-Knob Enhancer mode D can be a little too loud when the knob is around halfway
 
 ### 0.6.0
 - ✂️ **New: Splitter.** Pull a song apart into **vocals + beat**, or **vocals, drums, bass and everything else**
 - 🖱️ Right-click a song to open it, or use the new Splitter button in the Editor
-- 🐇 Two quality settings: **Fast**, and **Best**, which is cleaner but slower
+- 🐇 Two choices: **Fast**, and **Best**, which is cleaner but slower
 - 🤖 Runs with real AI on your own computer. Your song is never uploaded
-- 📥 Downloads itself once, the first time you use it (13 MB for Fast, 45 MB for Best). After that it works offline
-- 🎚️ Every part lands on its own track, and together they add back up to your exact original
-- 🔇 Your original stays in the project, muted. Other clips on the same track keep playing
-- ⏳ Shows about how long is left, and you can cancel any time. One undo puts everything back
-- 🚀 Uses more of your processor so songs split faster
-- 🛡️ A damaged Splitter download is thrown away and fetched again next time
+- 📥 The first time you use it, it downloads what it needs (13 MB for Fast, 45 MB for Best). After that it works offline
+- 🎚️ Every part gets its own track. Your original stays in the project, muted
+- ⏳ It shows about how long is left, and you can cancel any time. One undo puts everything back
 - 📏 Works on clips up to 15 minutes long
-- 🎯 **FL Studio presets now read Auto-Tune.** Retune speed, humanize, key, scale and transpose load into Pitch Tune
-- 🎹 If the preset left Auto-Tune on C major, Pitch Tune follows your song's key instead
-- 🙏 Credits for the Splitter are in the About screen
+- 🎯 **FL Studio presets with Auto-Tune work now.** Your Auto-Tune settings load into Pitch Tune
 
 ### 0.5.1
-- 📋 Fixed: copied clips now paste onto the track you clicked
+- 📋 Copied clips paste onto the track you clicked
 
 ### 0.5.0
 - ➕ New **Add Track** menu with Voice, Instruments, Drum Machine, Sampler, Guitar and Bass
@@ -213,27 +178,27 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 - 🎯 AutoPitch is now called Pitch Tune
 
 ### 0.4.1
-- ⚡ You can update without saving when your project has no clips in it
+- ⚡ The app no longer asks you to save an empty project when you update
 
 ### 0.4.0
-- 🎤 Presets that use Vocal Finalizer have a new, closer tone and volume
-- ↔️ Fixed: Width no longer adds an echo to vocals
+- 🎤 FL Studio presets that use Vocal Finalizer sound closer to the real thing
+- ↔️ The Width knob no longer adds an echo to your vocals
 - 🔁 Import your presets again to get the new sound
 
 ### 0.3.0
-- 🎛️ Imported FL Studio presets sound much closer: EQ, multiband compressor, reverb, delay, soft clipper and enhancer
-- 🐛 Fixed: effects could be missing their settings at the start of an export
+- 🎛️ FL Studio presets sound much closer to the real thing
+- 🐛 The start of an exported song no longer plays without its effects
 
 ### 0.2.2
-- 🧲 New **Free move** button to drag clips anywhere. Clips snap into place when it is off
+- 🧲 New **Free move** button to drag clips anywhere. When it is off, clips snap into place
 
 ### 0.2.1
-- 🌐 Updates work without typing in a GitHub name
+- 🌐 The app finds new updates by itself
 
 ### 0.2.0
-- 🔄 Updates from inside the app
-- 🎛️ FL Studio preset import reads your real knob settings
-- 🔊 Voice-only recordings are no longer quieter than stereo ones
+- 🔄 You can update from inside the app
+- 🎛️ Importing an FL Studio preset copies your real knob settings
+- 🔊 Voice recordings are no longer too quiet
 
 </details>
 
