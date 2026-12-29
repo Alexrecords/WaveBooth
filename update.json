@@ -1,6 +1,6 @@
 {
- "version": "0.8.1",
- "file": "Wavebooth-Update-0.8.1.exe",
- "sha256": "bc5c625bd1be79eea0da62d7ed4cd53b30edad65e6d58709536cb80ef14cd1fe",
- "notes": "\ud83c\udfac Wavebooth opens with a short animation, about 3 seconds: two halves of a wave lock together, squeeze into the logo, and the name clicks on\n\ud83d\udd0a Swooshes, clicks and a warm chord that follow the picture. We made every sound ourselves\n\u23ed\ufe0f Click or press any key to skip it. That press does nothing else in the app\n\u267f It stays off if you turned animation effects off in Windows\n\ud83d\ude80 Your song and the start screen are already loading behind it"
+ "version": "0.8.2",
+ "file": "Wavebooth-Update-0.8.2.exe",
+ "sha256": "6656b853d5d2fc0d7c932598c1f478c12b356216d9e2d0290115ba2bd272694f",
+ "notes": "\ud83d\udd0a The opening animation plays its sounds now. In 0.8.1 it could stay silent\n\ud83c\udfa7 The swooshes, clicks and chord also play when your speakers need a moment to start, or when you picked an output in Settings\n\ud83c\udfaf Picture and sound stay together. The animation waits for your speakers, 3 seconds at most\n\ud83c\udfac New since 0.8.0: Wavebooth opens with a short animation. Click or press any key to skip it"
 }
