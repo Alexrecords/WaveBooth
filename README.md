@@ -28,7 +28,19 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 
 ## 🆕 What's new
 
-### 📥 0.8.0
+### 🎬 0.8.1
+🎬 **Wavebooth has an opening animation.** The pieces click together and turn into the logo, with sound.
+
+- 🎬 About 3 seconds: two halves of a wave lock together, squeeze into the logo, and the Wavebooth name clicks on
+- 🔊 Swooshes, clicks and a warm chord that follow the picture. We made every sound ourselves
+- ⏭️ Click or press any key to skip it. That press does nothing else in the app
+- ♿ It stays off if you turned animation effects off in Windows
+- 🚀 Your song and the start screen are already loading behind it
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.8.0
 📥 **Bring your songs over from BandLab and other apps.** Drop all the files of a song at once and keep working on it here.
 
 **Bring in a song**
@@ -52,9 +64,6 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 - 📦 Songs with a lot of silence make smaller files. Older versions can still open them
 - 🧹 Opening another song frees the memory of the one before
 - 💬 If saving fails, the message says why in plain words, and the song file you already had stays whole
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.7.0
 🌊 **The app is now called Wavebooth.** New look, a much faster Splitter and a mic level bar.
