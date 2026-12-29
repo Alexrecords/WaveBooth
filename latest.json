@@ -1,6 +1,6 @@
 {
- "version": "0.2.2",
- "file": "StudioLabs-Update-0.2.2.exe",
- "sha256": "91ebed788ed23989af81f96c345e22607ff817dddf174f53a69002aca087cce6",
- "notes": "New Free move button. Clips snap into place again unless it is on."
+ "version": "0.3.0",
+ "file": "StudioLabs-Update-0.3.0.exe",
+ "sha256": "d156dfbb506166ed41b8f198293bff704a02d07e1f405bac420c9a07abf935a5",
+ "notes": "FL presets sound much closer to FL Studio. Import your presets again to get the new sound."
 }
