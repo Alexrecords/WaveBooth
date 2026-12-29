@@ -28,14 +28,22 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 
 ## 🆕 What's new
 
-### 🔊 0.8.2
+### ↩️ 0.8.3
+↩️ **Undo no longer loses your recording.** If you deleted something while recording, Ctrl+Z could throw the recording away.
+
+- ↩️ Delete a track or clip while you are recording, then press Ctrl+Z: it comes back and your recording stays
+- ⏺️ Ctrl+Z and Ctrl+Shift+Z now work while you record, for anything you changed since you pressed Record. Before, they did nothing
+- 💬 If there is nothing to undo yet, the app tells you to stop the recording first
+- 🎹 The same goes for notes you record on an instrument
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.8.2
 🔊 **The opening animation plays its sounds now.** In 0.8.1 it could stay silent.
 
 - 🔊 The swooshes, clicks and chord also play when your speakers need a moment to start, or when you picked an output in Settings
 - 🎯 Picture and sound stay together. The animation waits for your speakers, 3 seconds at most
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.8.1
 🎬 **Wavebooth has an opening animation.** The pieces click together and turn into the logo, with sound.

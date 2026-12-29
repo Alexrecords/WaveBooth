@@ -1,6 +1,6 @@
 {
- "version": "0.8.2",
- "file": "Wavebooth-Update-0.8.2.exe",
- "sha256": "6656b853d5d2fc0d7c932598c1f478c12b356216d9e2d0290115ba2bd272694f",
- "notes": "\ud83d\udd0a The opening animation plays its sounds now. In 0.8.1 it could stay silent\n\ud83c\udfa7 The swooshes, clicks and chord also play when your speakers need a moment to start, or when you picked an output in Settings\n\ud83c\udfaf Picture and sound stay together. The animation waits for your speakers, 3 seconds at most\n\ud83c\udfac New since 0.8.0: Wavebooth opens with a short animation. Click or press any key to skip it"
+ "version": "0.8.3",
+ "file": "Wavebooth-Update-0.8.3.exe",
+ "sha256": "b2888f6bdb7cf755c7402d79e176fee7aa7cc925193be8c93b07541a55ad8260",
+ "notes": "\u21a9\ufe0f Delete a track or clip while you are recording, then press Ctrl+Z: it comes back and your recording stays. Before, the recording was thrown away\n\u23fa\ufe0f Ctrl+Z and Ctrl+Shift+Z now work while you record, for anything you changed since you pressed Record. Before, they did nothing\n\ud83d\udcac If there is nothing to undo yet, the app tells you to stop the recording first\n\ud83c\udfb9 The same goes for notes you record on an instrument"
 }
