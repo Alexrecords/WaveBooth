@@ -28,16 +28,52 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 
 ## 🆕 What's new
 
-### ↩️ 0.8.3
+### 🐛 0.8.4
+🐛 **A big bug fix update, and thinner splits.** We checked the whole app and fixed what we found.
+
+- ✂️ Split a clip into any size, also a really thin piece. Right-click and **Split here** cuts exactly where you click. It used to jump to the nearest quarter note
+
+**Recording**
+- 🎤 Changing the mic or its channels while you record no longer makes the rest of the take silent. The new choice is used from the next recording
+- 🛑 The idea generator and the Splitter wait until you stop recording. They used to cut the take off
+- 🚪 Closing the window while you record keeps the take and asks if you want to save. Right after a save, it used to close without asking
+- 🛟 Closing the "Unsaved recording found" or "Recover your work?" question without an answer no longer deletes anything, and the buttons say what they do
+- 🔴 Picking a track to record in the mixer lets go of the other one, so your recording lands on the right track
+- 🎧 Monitoring works the same way: the track you pick last is the one you hear
+
+**Undo and playing**
+- ↩️ Ctrl+Z skips steps where nothing changed, like touching a fader or opening Mastering. It used to look like undo did nothing
+- ⌨️ Space plays right after you change the tempo or key
+- 🕐 The clock no longer shows 60 seconds
+- 🎹 With the sustain pedal down, a key you press again keeps sounding when you let go of the pedal
+- ✋ Escape closes menus
+- 🎚️ A knob no longer sticks to the mouse when a drag is interrupted
+
+**Tracks and notes**
+- 🔇 Bouncing or splitting a soloed track no longer makes the whole song silent
+- 🎼 Humanize, Quantize and Split no longer bring back notes you trimmed off
+- 🧼 Noise removal keeps your voice at full level when a recording has few pauses. It could turn it down to about half
+
+**Files**
+- 🎵 MIDI files with every instrument in one track come in as separate tracks
+- 🥁 Drum swing is kept in MIDI exports
+- 📦 Batch mastering keeps both songs when two files have the same name
+- 💾 A failed export no longer leaves a half file on your disk
+- 💬 A file that can't be opened gives a message instead of nothing
+- 📥 Files you drop while the app asks about lost work wait for your answer
+- 🪟 Shortcuts from the Alt menu no longer work behind an open window
+- 📶 The mic level bar starts with one click after you open another song
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.8.3
 ↩️ **Undo no longer loses your recording.** If you deleted something while recording, Ctrl+Z could throw the recording away.
 
 - ↩️ Delete a track or clip while you are recording, then press Ctrl+Z: it comes back and your recording stays
 - ⏺️ Ctrl+Z and Ctrl+Shift+Z now work while you record, for anything you changed since you pressed Record. Before, they did nothing
 - 💬 If there is nothing to undo yet, the app tells you to stop the recording first
 - 🎹 The same goes for notes you record on an instrument
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.8.2
 🔊 **The opening animation plays its sounds now.** In 0.8.1 it could stay silent.
