@@ -1,6 +1,6 @@
 {
- "version": "0.4.0",
- "file": "StudioLabs-Update-0.4.0.exe",
- "sha256": "22747d7d9f635fcc7c50d5404848915f9512c20135d851ad5fec5260ba84c9ba",
- "notes": "- Vocal Finalizer presets (like main rec and backing vocals) now closely match the real plugin's tone and volume\n- Fixed: Width no longer adds an echo to vocals\n- Import your presets again to get the new sound"
+ "version": "0.4.1",
+ "file": "StudioLabs-Update-0.4.1.exe",
+ "sha256": "4939bcc8e91f74454e365fee8360a37ae80e49f2c279e23ad484a84bb3079d66",
+ "notes": "- You can update without saving when your project has no clips in it\n- From 0.4.0: Vocal Finalizer presets closely match the real plugin. Import your presets again to get the new sound"
 }

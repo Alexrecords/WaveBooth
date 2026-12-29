@@ -10,6 +10,9 @@ StudioLabs is a free music studio for Windows. Drag in a beat, record vocals wit
 
 ## What's new
 
+### 0.4.1
+- You can update without saving when your project has no clips in it
+
 ### 0.4.0
 - Presets that use Vocal Finalizer now closely match the real plugin's tone and volume
 - Fixed: Width no longer adds an echo to vocals
