@@ -27,7 +27,23 @@ StudioLabs is a free music studio for Windows. Drag in a beat, record vocals, pr
 
 ## 🆕 What's new
 
-### 🔥 0.6.0
+### 🔥 0.6.1
+- 🎛️ **Import FL preset now reads three more plugins:** Panagement 2, Fruity Fast Dist and Finisher NEO
+- 🌌 **New effect: Far & Room (Panagement style).** Move a sound near or far, pan it, and pick from five rooms: Dark, Concrete, Wood, Heaven and Cave
+- 🔥 **New effect: FL Fast Dist.** Distortion with types A and B, tuned against real FL Studio renders
+- 🎸 **New effect: Dual Amp Finisher.** Our own two-amp effect with drive and room sound
+- 🔄 If a preset uses Finisher NEO, Dual Amp Finisher takes its place, turned on or off as the preset had it, with the preset's knob settings. It is our own effect, so it does not sound the same as NEO
+- ✨ **Soundgoodizer modes A, B and C now each have their own sound,** tuned against FL Studio. Before, they all sounded like mode D
+- 💬 The import message tells you when a plugin was swapped for one of ours
+- 📋 It also lists any Panagement settings that could not be copied, like tilt, LFO and delay
+- 🔁 Import your presets again to get the new effects
+- 👂 Songs that already use Soundgoodizer A, B or C will sound different after this update
+- ⚠️ Known issue: Soundgoodizer mode D can be about 1 dB too loud around half amount
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.6.0
 - ✂️ **New: Splitter.** Pull a song apart into **vocals + beat**, or **vocals, drums, bass and everything else**
 - 🖱️ Right-click a song to open it, or use the new Splitter button in the Editor
 - 🐇 Two quality settings: **Fast**, and **Best**, which is cleaner but slower
@@ -42,9 +58,6 @@ StudioLabs is a free music studio for Windows. Drag in a beat, record vocals, pr
 - 🎯 **FL Studio presets now read Auto-Tune.** Retune speed, humanize, key, scale and transpose load into Pitch Tune
 - 🎹 If the preset left Auto-Tune on C major, Pitch Tune follows your song's key instead
 - 🙏 Credits for the Splitter are in the About screen
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.5.1
 - 📋 Fixed: copied clips now paste onto the track you clicked
@@ -84,5 +97,5 @@ StudioLabs is a free music studio for Windows. Drag in a beat, record vocals, pr
 📦 The `StudioLabs-Update` file, `latest.json` and the `models` folder are for the app itself. You do not need to download them. Earlier updates are in [old-versions](old-versions).
 
 ---
-FL Studio is a trademark of Image-Line, and Auto-Tune is a trademark of Antares. StudioLabs is not affiliated with Image-Line, Antares or NoiseAsh.
+FL Studio is a trademark of Image-Line, and Auto-Tune is a trademark of Antares. Panagement is by Auburn Sounds and Finisher NEO is by UJAM. StudioLabs is not affiliated with Image-Line, Antares, NoiseAsh, Auburn Sounds or UJAM.
 StudioLabs is built on Electron and includes lamejs (LGPL-3.0), fflate (MIT) and ONNX Runtime (MIT). The Splitter uses [SCNet](https://github.com/starrytong/SCNet) by starrytong (MIT). Their licenses are included with the app.
