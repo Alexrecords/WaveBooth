@@ -21,9 +21,9 @@ StudioLabs is a free music studio for Windows. Drag in a beat, record vocals, pr
 
 ## 🚀 Get it
 
-1. ⬇️ [Download `StudioLabs-Setup.exe`](https://github.com/Alexrecords/studiolabs-updates/raw/main/StudioLabs-Setup.exe) and run it (about 105 MB, for 64-bit Windows 10 or 11).
+1. ⬇️ [Download `StudioLabs-Setup.exe`](https://github.com/Alexrecords/studiolabs-updates/raw/main/StudioLabs-Setup.exe) and run it (about 100 MB, for 64-bit Windows 10 or 11).
 2. ⚠️ Windows may warn you because the app is not code-signed. Click **More info**, then **Run anyway**.
-3. 🔄 The installer is an older version, so click the **Update** button when StudioLabs opens. That gets you everything below.
+3. 🔄 When there is a new version, StudioLabs shows an **Update** button. Already have StudioLabs? Close it before you run the installer.
 
 ## 🆕 What's new
 
