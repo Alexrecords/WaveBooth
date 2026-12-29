@@ -2,9 +2,7 @@
 
 <p align="center"><b>🎧 Your whole studio. Zero dollars. 🔥</b></p>
 
-<p align="center"><a href="https://github.com/Alexrecords/studiolabs-updates/raw/main/StudioLabs-Setup.exe"><img src="art/download.svg" alt="Download Wavebooth for Windows" width="340"></a></p>
-
-> 👋 **StudioLabs is now Wavebooth.** Same app, new name and logo. The download still says StudioLabs until the next update.
+<p align="center"><a href="https://github.com/Alexrecords/studiolabs-updates/raw/main/Wavebooth-Setup.exe"><img src="art/download.svg" alt="Download Wavebooth for Windows" width="340"></a></p>
 
 Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, program drums, then mix, master and export in one app.
 
@@ -23,7 +21,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 
 ## 🚀 Get it
 
-1. ⬇️ [Download `StudioLabs-Setup.exe`](https://github.com/Alexrecords/studiolabs-updates/raw/main/StudioLabs-Setup.exe) and run it (about 100 MB, for 64-bit Windows 10 or 11).
+1. ⬇️ [Download `Wavebooth-Setup.exe`](https://github.com/Alexrecords/studiolabs-updates/raw/main/Wavebooth-Setup.exe) and run it (about 100 MB, for 64-bit Windows 10 or 11).
 2. ⚠️ Windows may warn you because the app is not code-signed. Click **More info**, then **Run anyway**.
 3. 🔄 When there is a new version, the app shows an **Update** button. Already have it? Close it before you run the installer.
 
@@ -121,7 +119,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 </details>
 
 ---
-📦 The `StudioLabs-Update` file, `latest.json` and the `models` folder are for the app itself. You do not need to download them. Earlier updates are in [old-versions](old-versions).
+📦 The Wavebooth update file, `latest.json` and the `models` folder are for the app itself. You do not need to download them. Earlier updates are in [old-versions](old-versions).
 
 ---
 FL Studio is a trademark of Image-Line, and Auto-Tune is a trademark of Antares. Panagement is by Auburn Sounds and Finisher NEO is by UJAM. Wavebooth is not affiliated with Image-Line, Antares, NoiseAsh, Auburn Sounds or UJAM.
