@@ -2,7 +2,7 @@
 
 <p align="center"><b>🎧 Your whole studio. Zero dollars. 🔥</b></p>
 
-<p align="center"><a href="https://github.com/Alexrecords/studiolabs-updates/raw/main/Wavebooth-Setup.exe"><img src="art/download.svg" alt="Download Wavebooth for Windows" width="340"></a></p>
+<p align="center"><a href="https://github.com/Alexrecords/WaveBooth/raw/main/Wavebooth-Setup.exe"><img src="art/download.svg" alt="Download Wavebooth for Windows" width="340"></a></p>
 
 Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, program drums, then mix, master and export in one app.
 
@@ -21,7 +21,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 
 ## 🚀 Get it
 
-1. ⬇️ [Download `Wavebooth-Setup.exe`](https://github.com/Alexrecords/studiolabs-updates/raw/main/Wavebooth-Setup.exe) and run it (about 100 MB, for 64-bit Windows 10 or 11).
+1. ⬇️ [Download `Wavebooth-Setup.exe`](https://github.com/Alexrecords/WaveBooth/raw/main/Wavebooth-Setup.exe) and run it (about 100 MB, for 64-bit Windows 10 or 11).
 2. ⚠️ Windows may warn you because the app is not code-signed. Click **More info**, then **Run anyway**.
 3. 🔄 When there is a new version, the app shows an **Update** button. Already have it? Close it before you run the installer.
 
@@ -122,5 +122,22 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 📦 The Wavebooth update file, `latest.json` and the `models` folder are for the app itself. You do not need to download them. Earlier updates are in [old-versions](old-versions).
 
 ---
-FL Studio is a trademark of Image-Line, and Auto-Tune is a trademark of Antares. Panagement is by Auburn Sounds and Finisher NEO is by UJAM. Wavebooth is not affiliated with Image-Line, Antares, NoiseAsh, Auburn Sounds or UJAM.
-Wavebooth is built on Electron and includes lamejs (LGPL-3.0), fflate (MIT) and ONNX Runtime (MIT). The Splitter uses [SCNet](https://github.com/starrytong/SCNet) by starrytong (MIT). Their licenses are included with the app.
+<sub>**Wavebooth terms and privacy** · Last updated December 29, 2026</sub>
+
+<sub>Wavebooth is a free music studio app for Windows. By installing or using it, you agree to these terms. If you don’t agree, please don’t use the app.</sub>
+
+<sub>**Using the app.** Wavebooth is free for personal and commercial music. You own the music you make with it. We claim no rights to your songs, recordings or projects. You may share the official download link. Please don’t sell the app, or share a changed copy under the Wavebooth name. Parts of the app made by others have their own licenses. Those licenses come first for those parts, including any right to change or study them.</sub>
+
+<sub>**Your songs and other people’s songs.** Only import, split, sample or share music that you own or have permission to use. Splitting a song does not give you rights to its vocals, beat or any other part. You are responsible for what you make and release with Wavebooth. Only import presets that you are allowed to use.</sub>
+
+<sub>**No guarantee.** Wavebooth is provided as it is, without any warranty. It may have bugs, and it may not suit every use. Save often and keep backups of anything important. As far as the law allows, the makers of Wavebooth are not responsible for lost work, lost money or other damage that comes from using the app or not being able to use it. Some places don’t allow these limits, so parts of this section may not apply to you.</sub>
+
+<sub>**Privacy.** There is no account, and Wavebooth does not collect your name, email, songs or usage. Your songs, recordings and projects stay on your computer. The Splitter also runs on your computer. The microphone is used when you record, monitor your voice or use the tuner, and for a moment when Settings lists your devices. The app goes online for two things: checking for updates each time it starts and installing them if you say yes, and downloading the Splitter the first time you use it. Those downloads come from GitHub. Like any website, GitHub can see your internet address. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) covers that. If you uninstall Wavebooth, your songs, settings and unsaved recordings stay on your computer until you delete them.</sub>
+
+<sub>**Other companies’ names.** FL Studio is a trademark of Image-Line, and Auto-Tune is a trademark of Antares. Panagement is by Auburn Sounds and Finisher NEO is by UJAM. Other product names belong to their owners. Wavebooth is independent and is not made, approved or supported by any of these companies or by NoiseAsh. Effects loaded from FL Studio presets are our own versions and may sound different from the originals.</sub>
+
+<sub>**Credits.** Wavebooth is built on Electron and Chromium. It includes lamejs (LGPL-3.0) for MP3 export, based on [LAME](https://lame.sourceforge.io), with [source code here](https://github.com/shijinyu/lamejs). It also includes fflate (MIT), ONNX Runtime (MIT) and [SCNet](https://github.com/starrytong/SCNet) by starrytong (MIT). Their licenses come with the app.</sub>
+
+<sub>**Changes.** These terms can change when the app changes. The newest version is always on this page, with its date at the top.</sub>
+
+<sub>**Contact.** Questions, or think something in the app belongs to you? [Open an issue](https://github.com/Alexrecords/WaveBooth/issues). We’ll look into it and fix or remove it if needed.</sub>
