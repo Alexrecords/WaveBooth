@@ -1,10 +1,12 @@
-<p align="center"><img src="art/banner.svg" alt="StudioLabs, a free music studio for Windows" width="100%"></p>
+<p align="center"><img src="art/banner.svg" alt="Wavebooth, a free music studio for Windows" width="100%"></p>
 
 <p align="center"><b>🎧 Your whole studio. Zero dollars. 🔥</b></p>
 
-<p align="center"><a href="https://github.com/Alexrecords/studiolabs-updates/raw/main/StudioLabs-Setup.exe"><img src="art/download.svg" alt="Download StudioLabs for Windows" width="340"></a></p>
+<p align="center"><a href="https://github.com/Alexrecords/studiolabs-updates/raw/main/StudioLabs-Setup.exe"><img src="art/download.svg" alt="Download Wavebooth for Windows" width="340"></a></p>
 
-StudioLabs is a free music studio for Windows. Drag in a beat, record vocals, program drums, then mix, master and export in one app.
+> 👋 **StudioLabs is now Wavebooth.** Same app, new name and logo. The download still says StudioLabs until the next update.
+
+Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, program drums, then mix, master and export in one app.
 
 ## 🎶 What you can do
 
@@ -23,7 +25,7 @@ StudioLabs is a free music studio for Windows. Drag in a beat, record vocals, pr
 
 1. ⬇️ [Download `StudioLabs-Setup.exe`](https://github.com/Alexrecords/studiolabs-updates/raw/main/StudioLabs-Setup.exe) and run it (about 100 MB, for 64-bit Windows 10 or 11).
 2. ⚠️ Windows may warn you because the app is not code-signed. Click **More info**, then **Run anyway**.
-3. 🔄 When there is a new version, StudioLabs shows an **Update** button. Already have StudioLabs? Close it before you run the installer.
+3. 🔄 When there is a new version, the app shows an **Update** button. Already have it? Close it before you run the installer.
 
 ## 🆕 What's new
 
@@ -122,5 +124,5 @@ StudioLabs is a free music studio for Windows. Drag in a beat, record vocals, pr
 📦 The `StudioLabs-Update` file, `latest.json` and the `models` folder are for the app itself. You do not need to download them. Earlier updates are in [old-versions](old-versions).
 
 ---
-FL Studio is a trademark of Image-Line, and Auto-Tune is a trademark of Antares. Panagement is by Auburn Sounds and Finisher NEO is by UJAM. StudioLabs is not affiliated with Image-Line, Antares, NoiseAsh, Auburn Sounds or UJAM.
-StudioLabs is built on Electron and includes lamejs (LGPL-3.0), fflate (MIT) and ONNX Runtime (MIT). The Splitter uses [SCNet](https://github.com/starrytong/SCNet) by starrytong (MIT). Their licenses are included with the app.
+FL Studio is a trademark of Image-Line, and Auto-Tune is a trademark of Antares. Panagement is by Auburn Sounds and Finisher NEO is by UJAM. Wavebooth is not affiliated with Image-Line, Antares, NoiseAsh, Auburn Sounds or UJAM.
+Wavebooth is built on Electron and includes lamejs (LGPL-3.0), fflate (MIT) and ONNX Runtime (MIT). The Splitter uses [SCNet](https://github.com/starrytong/SCNet) by starrytong (MIT). Their licenses are included with the app.
