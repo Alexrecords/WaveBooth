@@ -8,6 +8,29 @@ StudioLabs is a free music studio for Windows. Drag in a beat, record vocals wit
 2. Windows may warn you because the app is not code-signed. Click **More info**, then **Run anyway**.
 3. StudioLabs checks this page when it opens and shows an **Update** button when there is a new version.
 
+## What's new
+
+### 0.4.0
+- Presets that use Vocal Finalizer now closely match the real plugin's tone and volume
+- Fixed: Width no longer adds an echo to vocals
+- Import your presets again to get the new sound
+
+### 0.3.0
+- FL Studio presets sound much closer to the real thing: EQ, multiband compressor, reverb, delay, soft clipper and Soundgoodizer
+- Fixed: effects could be missing their settings at the start of an export
+
+### 0.2.2
+- New **Free move** button to drag clips anywhere. Clips snap into place when it is off
+
+### 0.2.1
+- Updates work without typing in a GitHub name
+
+### 0.2.0
+- Updates from inside the app
+- FL Studio preset import reads your real knob settings
+- Voice-only recordings are no longer quieter than stereo ones
+
+---
 The `StudioLabs-Update` file and `latest.json` are for the in-app updater. You do not need to download them. Earlier updates are in [old-versions](old-versions).
 
 ---

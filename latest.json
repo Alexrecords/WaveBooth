@@ -1,6 +1,6 @@
 {
- "version": "0.3.0",
- "file": "StudioLabs-Update-0.3.0.exe",
- "sha256": "d156dfbb506166ed41b8f198293bff704a02d07e1f405bac420c9a07abf935a5",
- "notes": "FL presets sound much closer to FL Studio. Import your presets again to get the new sound."
+ "version": "0.4.0",
+ "file": "StudioLabs-Update-0.4.0.exe",
+ "sha256": "22747d7d9f635fcc7c50d5404848915f9512c20135d851ad5fec5260ba84c9ba",
+ "notes": "- Vocal Finalizer presets (like main rec and backing vocals) now closely match the real plugin's tone and volume\n- Fixed: Width no longer adds an echo to vocals\n- Import your presets again to get the new sound"
 }
