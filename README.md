@@ -1,30 +1,30 @@
-<p align="center"><img src="art/banner.svg" alt="Wavebooth, a free music studio for Windows" width="100%"></p>
+<p align="center"><img src="art/banner.svg" alt="Wavebooth. Your whole studio. Zero dollars." width="100%"></p>
 
-<p align="center"><b>🎧 Your whole studio. Zero dollars. 🔥</b></p>
+<p align="center"><a href="https://github.com/Alexrecords/WaveBooth/raw/main/Wavebooth-Setup.exe"><img src="art/download.svg" alt="Download Wavebooth for Windows" width="380"></a></p>
 
-<p align="center"><a href="https://github.com/Alexrecords/WaveBooth/raw/main/Wavebooth-Setup.exe"><img src="art/download.svg" alt="Download Wavebooth for Windows" width="340"></a></p>
-
-Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, program drums, then mix, master and export in one app.
-
-## 🎶 What you can do
-
-| | |
-|---|---|
-| 🎤 **Record vocals** | Pitch Tune, reverb, delay and more |
-| 📥 **Bring in a song** | Every track from BandLab or another app, lined up |
-| ✂️ **Split songs** | Pull the vocals, drums or bass out |
-| 🥁 **Make beats** | Drum machine with 14 kits |
-| 🎹 **Play instruments** | 29 built in, with a piano roll |
-| 🎸 **Plug in** | Guitar and bass amps |
-| 🎛️ **Import FL Studio presets** | Get close to the sound you love |
-| 💿 **Master and export** | WAV, MP3, stems and MIDI |
-| 🔒 **Keep it yours** | No account, no subscription, songs stay on your computer |
+<p align="center">🆓 Nothing locked &nbsp;·&nbsp; 👤 No account &nbsp;·&nbsp; 🔒 Your songs stay on your PC</p>
 
 ## 🚀 Get it
 
-1. ⬇️ [Download `Wavebooth-Setup.exe`](https://github.com/Alexrecords/WaveBooth/raw/main/Wavebooth-Setup.exe) and run it (about 100 MB, for 64-bit Windows 10 or 11).
-2. ⚠️ Windows may warn you because the app is not code-signed. Click **More info**, then **Run anyway**.
-3. 🔄 When there is a new version, the app shows an **Update** button. Already have it? Close it before you run the installer.
+1. ⬇️ [Download `Wavebooth-Setup.exe`](https://github.com/Alexrecords/WaveBooth/raw/main/Wavebooth-Setup.exe) (about 100 MB, for 64-bit Windows 10 or 11).
+2. 🖱️ Open it and follow the steps. Already have Wavebooth? Close it first.
+3. 🎓 Start the tutorial, or just drag in a beat.
+
+When there is a new version, the app shows an **Update** button.
+
+### 🛡️ What Windows might say
+
+**"Windows protected your PC"** is a blue window you may see when you open the installer. Windows shows it for apps it doesn't know yet, and Wavebooth isn't code-signed, so it can't show a verified publisher. If you got the file from this page, click **More info**, then **Run anyway**.
+
+**If your antivirus blocks the file,** leave your antivirus on and don't open the file. [Tell us here](https://github.com/Alexrecords/WaveBooth/issues) and we'll look into it.
+
+**Good to know:**
+
+- 🌐 The app only goes online to check for updates, and to download the Splitter the first time you use it
+- 🎙️ Your recordings stay on your computer. Nothing you make gets uploaded
+- 🗑️ Changed your mind? Uninstall it like any other app, in Windows Settings > Apps
+
+<p align="center"><img src="art/wave.svg" alt="" width="100%"></p>
 
 ## 🆕 What's new
 
@@ -240,6 +240,42 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 - 🔊 Voice recordings are no longer too quiet
 
 </details>
+
+<p align="center"><img src="art/wave.svg" alt="" width="100%"></p>
+
+## 👋 Welcome in
+
+Wavebooth is a free music studio for Windows. Drag in a beat, record your voice, make your own drums and finish the whole song in one app. Never made a song before? A built-in tutorial walks you through your first one.
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/app.png"><img src="art/app.webp" alt="Wavebooth playing a song, with Pitch Tune, the drum machine, the piano roll and the effects opening one by one" width="100%"></picture></p>
+
+<p align="center"><sub>☝️ This is the real app playing a song.</sub></p>
+
+<p align="center"><img src="art/wave.svg" alt="" width="100%"></p>
+
+## 🎶 What you can do
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="art/tune.png" alt="The Pitch Tune panel" width="100%"><br><b>🎤 Tune your voice</b><br>From a light touch to full robot</td>
+<td width="50%" align="center"><img src="art/drums.png" alt="The drum machine" width="100%"><br><b>🥁 Make beats</b><br>Drum machine with 14 kits</td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="art/roll.png" alt="The piano roll" width="100%"><br><b>🎹 Write melodies</b><br>29 instruments and a piano roll</td>
+<td width="50%" align="center"><img src="art/fx.png" alt="The effects panel" width="100%"><br><b>🎛️ Add effects</b><br>Reverb, delay, EQ and lots more</td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="art/split.png" alt="The Splitter window" width="100%"><br><b>✂️ Split songs</b><br>Pull out the vocals, drums or bass</td>
+<td width="50%" align="center"><img src="art/mix.png" alt="The mixer" width="100%"><br><b>🎚️ Mix it</b><br>A fader and a meter for every track</td>
+</tr>
+</table>
+
+**And there's more:**
+
+- 📥 **Bring in a song** with every track lined up, from BandLab or another app
+- 🎛️ **Import FL Studio presets** and get close to the sound you love
+- 🎸 **Plug in** a guitar or bass and play through an amp
+- 💿 **Master and export** as WAV, MP3, stems or MIDI
 
 ---
 📦 The update files, `update.json`, `latest.json` and the `models` folder are for the app itself. You do not need to download them. One update file keeps an old name, because older copies of the app only look for that one. Earlier updates are in [old-versions](old-versions).
