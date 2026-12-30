@@ -28,7 +28,34 @@ When there is a new version, the app shows an **Update** button.
 
 ## 🆕 What's new
 
-### 🥁 0.9.3
+### 🎹 0.9.5
+🎯 **Fix one line without redoing the whole take, 506 instruments, 24 Pitch Tune styles and a lot more.**
+
+**Punch in**
+- 🎯 Messed up one line? Click where it begins, press **Punch in** and hit Record. Only that part is recorded again
+- ↔️ Slide the ends of the red part to make it as short or long as you want
+- ⏪ Your song starts two bars early so you can get ready, and it stops by itself. Ctrl+Z brings the old line back
+- 🥁 It works for drums and instruments too. You can also right-click a recording and pick **Record this part again**
+- 🎓 The tutorial shows you how
+
+**Sounds**
+- 🎹 506 instruments, up from 29: pianos, guitars, strings, brass, choirs, 808s, synths and more. Search for one or pick a group, and click a sound to hear it
+- 🎤 24 Pitch Tune styles, up from 6, with natural, robot, duet and harmony ones
+- 🎼 Make your own scale: pick **Custom** in the scale list and click the notes your voice may land on
+
+**Mixing**
+- 🎛️ AutoMix now places your tracks left and right too, not just their volume. Pick a style like Hip hop, Pop or Rock
+- 🎚️ 8 new one-knob effects: Air, Weight, Steady, Grit, Punch, Wide, Space and Echo. They're in a track's Effects, under **One knob**
+- 🧼 Noise removal is now called Voice Cleaner, and it can take out room echo too. A normal room gets clearly better, a tiled bathroom only a bit
+
+**Good to know**
+- 💾 Your old songs open and sound the same. A song that uses the new sounds needs this version to open right
+- ⚡ Exporting every track of a big song is faster
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.9.3
 🎯 **The BPM and metronome are right now, and you can hit Record while your song plays.**
 
 - 🥁 Drop a beat into a new song and Wavebooth finds the BPM for you. It used to just stay at 100
@@ -45,9 +72,6 @@ When there is a new version, the app shows an **Update** button.
 - 🗑️ Delete a take and the line goes back to where it started too
 - 🔁 Record in a loop from anywhere, and every round is kept as a take
 - 📦 The update file is smaller and simpler
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.9.0
 🎧 **A tutorial, takes that line up with Bluetooth headphones, and a lot of bug fixes.**
@@ -257,11 +281,11 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record your voice,
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="art/tune.png" alt="The Pitch Tune panel" width="100%"><br><b>🎤 Tune your voice</b><br>From a light touch to full robot</td>
+<td width="50%" align="center"><img src="art/tune.png" alt="The Pitch Tune panel" width="100%"><br><b>🎤 Tune your voice</b><br>24 styles, from a light touch to full robot</td>
 <td width="50%" align="center"><img src="art/drums.png" alt="The drum machine" width="100%"><br><b>🥁 Make beats</b><br>Drum machine with 14 kits</td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/roll.png" alt="The piano roll" width="100%"><br><b>🎹 Write melodies</b><br>29 instruments and a piano roll</td>
+<td width="50%" align="center"><img src="art/roll.png" alt="The piano roll" width="100%"><br><b>🎹 Write melodies</b><br>506 instruments and a piano roll</td>
 <td width="50%" align="center"><img src="art/fx.png" alt="The effects panel" width="100%"><br><b>🎛️ Add effects</b><br>Reverb, delay, EQ and lots more</td>
 </tr>
 <tr>
