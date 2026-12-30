@@ -28,7 +28,28 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 
 ## 🆕 What's new
 
-### 🎓 0.9.0
+### 🥁 0.9.3
+🎯 **The BPM and metronome are right now, and you can hit Record while your song plays.**
+
+- 🥁 Drop a beat into a new song and Wavebooth finds the BPM for you. It used to just stay at 100
+- 🎯 The metronome lines up with your beat, even if the file starts with a bit of silence
+- 🏷️ If the file name says the BPM, like "dark 147 bpm", it uses that number
+- ✋ If you typed in the BPM yourself, it stays the way you set it
+- ✌️ Clicking at half or double speed? Press the arrow next to the metronome and pick **Half** or **Double**
+- 🎤 Fixing the BPM later no longer moves your vocals off the beat
+- 🎶 Already have a song that's off? Right-click the beat, then Analyze region > **Detect tempo**. The metronome lines up and your vocals stay put
+- ⏱️ The metronome no longer clicks late when your PC is busy
+- 🎚️ Songs you bring in track by track line up with the metronome too
+- 🔴 Press Record while your song is playing and it records right there, with no count-in. You only get the count-in when the song is stopped
+- ⏪ When you stop recording, the white line goes back to where that take started, so you can listen or go again
+- 🗑️ Delete a take and the line goes back to where it started too
+- 🔁 Record in a loop from anywhere, and every round is kept as a take
+- 📦 The update file is smaller and simpler
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.9.0
 🎧 **A tutorial, takes that line up with Bluetooth headphones, and a lot of bug fixes.**
 
 - 🎓 New tutorial. Make a small song in 16 short steps while a card points at the right buttons. It pops up on a new install. Already have Wavebooth? It's in the ☰ menu
@@ -48,9 +69,6 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record vocals, pro
 - 📐 In a small window the tabs at the bottom stay on the screen while a panel is open
 - 🔒 The privacy text now says the mic is also used to measure your headphone delay
 - 🔧 Plus a bunch of smaller fixes
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.8.4
 🐛 **A big bug fix update, and you can cut clips as thin as you want.**
