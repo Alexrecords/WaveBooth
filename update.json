@@ -1,6 +1,6 @@
 {
- "version": "0.9.6",
- "file": "Wavebooth-Update-0.9.6.exe",
- "sha256": "efd8640a1f4e7a019ea788413bfd9a9e20f5cd3ad84d4d76f874e5be41f67bc0",
- "notes": "\ud83c\udfad New Voice Changer with 8 voices: Deep, Deeper, Natural Deep, Giant, Demon, Dark, High and Natural High. Click your vocal track, then Tune, then Voice Changer\n\ud83c\udfa4 Your recording stays safe. Turn the voice off any time and your own voice is back\n\u23f3 The first time you pick a voice it takes a moment to get ready, and a bar shows how far it is. While you record you hear your normal voice, and the new one comes on afterwards\n\ud83d\udcbe Your old songs sound the same. A song with a changed voice needs this version to play it\n\ud83c\udd95 Skipped 0.9.5? You also get Punch in, 506 instruments, 24 Pitch Tune styles, AutoMix styles and 8 one-knob effects"
+ "version": "0.9.7",
+ "file": "Wavebooth-Update-0.9.7.exe",
+ "sha256": "692c4046b7357b06de0bd2c116bbcca220ee4a252920891214a45addb1330248",
+ "notes": "\ud83c\udfe0 Wavebooth now opens on a home screen with all your songs in one list. Click Home at the top left to get back to it\n\ud83d\udd0e Click Find songs on this PC and it looks through your drives and adds every Wavebooth song it finds. You can search the list too\n\ud83c\udfa7 Click a song to get its own page. Play it, see its waveform, read its lyrics or export it, then click Studio to work on it\n\ud83d\udcc1 Pick a folder the first time you save, and every new song goes there without asking again. Change it any time in Settings\n\u270c\ufe0f Two songs with the same name? The new one gets a number, so nothing is saved over\n\ud83d\udcbe Opening another song now offers to save the one you were working on\n\u2795 Every way to start a song is under New song at the top right of the home screen"
 }

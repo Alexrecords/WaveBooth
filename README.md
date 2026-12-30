@@ -28,7 +28,25 @@ When there is a new version, the app shows an **Update** button.
 
 ## 🆕 What's new
 
-### 🎭 0.9.6
+### 🏠 0.9.7
+🏠 **All your songs in one place. No more digging through folders.**
+
+- 🏠 Wavebooth now opens on a home screen with all your songs in one list. Click **Home** at the top left to get back to it
+- 🔎 Click **Find songs on this PC** and it looks through your drives and adds every Wavebooth song it finds. You can search the list too
+- 🎧 Click a song to get its own page. Play it, see its waveform, read its lyrics or export it, then click **Studio** to work on it
+- 📁 Pick a folder the first time you save, and every new song goes there without asking again. Change it any time in **Settings**
+- ✌️ Two songs with the same name? The new one gets a number, so nothing is saved over
+- 💾 Opening another song now offers to save the one you were working on
+- ➕ Every way to start a song is under **New song** at the top right of the home screen
+
+<p align="center"><img src="art/home.png" alt="The home screen with a list of songs" width="80%"></p>
+
+<p align="center"><img src="art/song.png" alt="The page of one song, with its waveform and the Studio button" width="80%"></p>
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.9.6
 🎭 **New Voice Changer. Make your vocals deeper, higher, giant or demon.**
 
 - 🎭 8 voices: Deep, Deeper, Natural Deep, Giant, Demon, Dark, High and Natural High. Click your vocal track, then **Tune**, then **Voice Changer**
@@ -37,9 +55,6 @@ When there is a new version, the app shows an **Update** button.
 - 💾 Your old songs sound the same. A song with a changed voice needs this version to play it
 
 <p align="center"><img src="art/voice.png" alt="The Voice Changer with its 8 voices" width="80%"></p>
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.9.5
 🎯 **Fix one line without redoing the whole take, 506 instruments, 24 Pitch Tune styles and a lot more.**
@@ -306,6 +321,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record your voice,
 
 **And there's more:**
 
+- 🏠 **Find every song** on one home screen, with a page for each one
 - 🎭 **Change your voice** with 8 voices, from deep to demon to high
 - 📥 **Bring in a song** with every track lined up, from BandLab or another app
 - 🎛️ **Import FL Studio presets** and get close to the sound you love
