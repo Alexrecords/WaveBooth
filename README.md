@@ -28,7 +28,25 @@ When there is a new version, the app shows an **Update** button.
 
 ## 🆕 What's new
 
-### 🥁 0.9.8
+### 🔧 0.9.9
+🔧 **A big bug fix update for the whole app.**
+
+- 🛟 If Wavebooth crashes and gets your song back, Save goes to that song again, so you don't end up with two
+- 🎤 When the idea generator changes the BPM, your vocals stay on the beat
+- 👥 Harmonies come out as loud as the vocal they're made from
+- 🎭 A track with a changed voice keeps that voice after you use the Splitter on it
+- ↩️ One Ctrl+Z takes back a detected BPM all the way
+- 📋 Pressing Ctrl+Z while a menu is open no longer copies a track by accident
+- ⌨️ Esc closes Mastering and the other windows every time
+- ⏹️ Cancel works right away when you export
+- 📊 Exporting one track shows how far along it is, and you can cancel it
+- 🔧 Plus a bunch of smaller fixes
+- 💾 Your old songs open and sound the same
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.9.8
 🥁 **The Splitter now pulls a song apart into 7 parts, with the drums split up too.**
 
 - 🥁 Get vocals, kick, snare, toms & percussion, hats & cymbals, bass, and everything else, each on its own track. Right-click a song on a track, click **Splitter** and pick **7 parts**
@@ -38,9 +56,6 @@ When there is a new version, the app shows an **Update** button.
 - ⚠️ It works best on kick and snare and on drum machine beats. With a real drum kit, some of the toms can end up in the kick, and some cymbals in the snare
 
 <p align="center"><img src="art/seven.png" alt="A song split into 7 tracks" width="80%"></p>
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.9.7
 🏠 **All your songs in one place. No more digging through folders.**
