@@ -1,6 +1,6 @@
 {
- "version": "0.9.7",
- "file": "Wavebooth-Update-0.9.7.exe",
- "sha256": "692c4046b7357b06de0bd2c116bbcca220ee4a252920891214a45addb1330248",
- "notes": "\ud83c\udfe0 Wavebooth now opens on a home screen with all your songs in one list. Click Home at the top left to get back to it\n\ud83d\udd0e Click Find songs on this PC and it looks through your drives and adds every Wavebooth song it finds. You can search the list too\n\ud83c\udfa7 Click a song to get its own page. Play it, see its waveform, read its lyrics or export it, then click Studio to work on it\n\ud83d\udcc1 Pick a folder the first time you save, and every new song goes there without asking again. Change it any time in Settings\n\u270c\ufe0f Two songs with the same name? The new one gets a number, so nothing is saved over\n\ud83d\udcbe Opening another song now offers to save the one you were working on\n\u2795 Every way to start a song is under New song at the top right of the home screen"
+ "version": "0.9.8",
+ "file": "Wavebooth-Update-0.9.8.exe",
+ "sha256": "1466386d3b75497528c12c88cc0438749cc3bbced70c3c4d48d2cf6222b28fc9",
+ "notes": "\ud83e\udd41 The Splitter now pulls a song apart into 7 parts: vocals, kick, snare, toms & percussion, hats & cymbals, bass, and everything else. Right-click a song on a track, click Splitter and pick 7 parts\n\ud83c\udf9a\ufe0f Turn up just the kick, mute just the hats or swap out the snare. Play all 7 together and you get your original song back\n\ud83c\udfb8 The Splitter catches bass lines it used to miss, so less bass is left when you turn the bass down\n\u23f3 7 parts starts on Best, because that gives the cleanest bass. It takes longer than Fast, and downloads 45 MB the first time\n\u26a0\ufe0f It works best on kick and snare and on drum machine beats. With a real drum kit, some of the toms can end up in the kick, and some cymbals in the snare"
 }

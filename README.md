@@ -28,7 +28,21 @@ When there is a new version, the app shows an **Update** button.
 
 ## 🆕 What's new
 
-### 🏠 0.9.7
+### 🥁 0.9.8
+🥁 **The Splitter now pulls a song apart into 7 parts, with the drums split up too.**
+
+- 🥁 Get vocals, kick, snare, toms & percussion, hats & cymbals, bass, and everything else, each on its own track. Right-click a song on a track, click **Splitter** and pick **7 parts**
+- 🎚️ Turn up just the kick, mute just the hats or swap out the snare. Play all 7 together and you get your original song back
+- 🎸 The Splitter catches bass lines it used to miss, so less bass is left when you turn the bass down
+- ⏳ 7 parts starts on **Best**, because that gives the cleanest bass. It takes longer than Fast, and downloads 45 MB the first time
+- ⚠️ It works best on kick and snare and on drum machine beats. With a real drum kit, some of the toms can end up in the kick, and some cymbals in the snare
+
+<p align="center"><img src="art/seven.png" alt="A song split into 7 tracks" width="80%"></p>
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.9.7
 🏠 **All your songs in one place. No more digging through folders.**
 
 - 🏠 Wavebooth now opens on a home screen with all your songs in one list. Click **Home** at the top left to get back to it
@@ -42,9 +56,6 @@ When there is a new version, the app shows an **Update** button.
 <p align="center"><img src="art/home.png" alt="The home screen with a list of songs" width="80%"></p>
 
 <p align="center"><img src="art/song.png" alt="The page of one song, with its waveform and the Studio button" width="80%"></p>
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.9.6
 🎭 **New Voice Changer. Make your vocals deeper, higher, giant or demon.**
@@ -314,7 +325,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record your voice,
 <td width="50%" align="center"><img src="art/fx.png" alt="The effects panel" width="100%"><br><b>🎛️ Add effects</b><br>Reverb, delay, EQ and lots more</td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/split.png" alt="The Splitter window" width="100%"><br><b>✂️ Split songs</b><br>Pull out the vocals, drums or bass</td>
+<td width="50%" align="center"><img src="art/split.png" alt="The Splitter window" width="100%"><br><b>✂️ Split songs</b><br>Pull out the vocals, kick, snare, bass and more</td>
 <td width="50%" align="center"><img src="art/mix.png" alt="The mixer" width="100%"><br><b>🎚️ Mix it</b><br>A fader and a meter for every track</td>
 </tr>
 </table>
@@ -346,7 +357,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record your voice,
 
 <sub>**Other companies’ names.** FL Studio is a trademark of Image-Line, and Auto-Tune is a trademark of Antares. Panagement is by Auburn Sounds and Finisher NEO is by UJAM. Other product names belong to their owners. Wavebooth is independent and is not made, approved or supported by any of these companies or by NoiseAsh. Effects loaded from FL Studio presets are our own versions and may sound different from the originals.</sub>
 
-<sub>**Credits.** Wavebooth is built on Electron and Chromium. It includes lamejs (LGPL-3.0) for MP3 export, based on [LAME](https://lame.sourceforge.io), with [source code here](https://github.com/shijinyu/lamejs). It also includes fflate (MIT) and [SCNet](https://github.com/starrytong/SCNet) by starrytong (MIT). The Splitter runs on ONNX Runtime (MIT) and, on graphics cards, Microsoft DirectML. Their licenses come with the app.</sub>
+<sub>**Credits.** Wavebooth is built on Electron and Chromium. It includes lamejs (LGPL-3.0) for MP3 export, based on [LAME](https://lame.sourceforge.io), with [source code here](https://github.com/shijinyu/lamejs). It also includes fflate (MIT) and [SCNet](https://github.com/starrytong/SCNet) by starrytong (MIT). The kick, snare, toms and hats part is our own model, which learned from free drum recordings (Versilian Studios, Karoryfer Samples, the Stargate and Meadowlark sample packs, all CC0) and rhythms from the [Groove MIDI Dataset](https://magenta.tensorflow.org/datasets/groove) by Google (CC BY 4.0). The Splitter runs on ONNX Runtime (MIT) and, on graphics cards, Microsoft DirectML. Their licenses come with the app.</sub>
 
 <sub>**Changes.** These terms can change when the app changes. The newest version is always on this page, with its date at the top.</sub>
 
