@@ -28,7 +28,32 @@ When there is a new version, the app shows an **Update** button.
 
 ## 🆕 What's new
 
-### 🔧 0.9.9
+### 🚀 0.9.10
+🚀 **Seven new things at once: free beats, a beat that makes room for your voice, song versions and more.**
+
+- 🕘 Song versions: go back to how your song was earlier today or on another day, even if you deleted a take since. Click ☰, then Song versions
+- 🎤 Your beat can dip a little whenever you rap or sing, so your voice stays on top. Open the Mixer and click Dip beat
+- 🎚️ Track groups: put all your ad-libs in one group with one volume and one set of effects. Click ⋮ on a track, then Group
+- 🌊 Effects can change during your song. Click the A on a track, pick a knob and draw how it moves
+- 🗣️ Put an echo or reverb on just one word, or make a part go muffled right before the drop. Right-click the clip, then Change the sound here
+- ✍️ Type a sound, get effects: open Effects, type something like "dark trap vocal with lots of echo" and press Enter
+- 🪄 Smart Tools: right-click a clip with notes or drums, and the app adds more bars, a bass, chords, a melody or drums that fit
+- 🎵 29 free beats: click New song, then Use a free beat. Every part is on its own track, so you can change it
+- 🔁 227 loops that follow the tempo and key of your song, and 194 single sounds. Find them under Library at the bottom
+- ✨ Three new effects: Echo Throw, Reverb Throw and Volume
+- 📍 With Free move on, the points on a line can go anywhere
+- 🔧 Master FX in the Mixer now opens the effects of the whole song
+- 💾 Your old songs open and sound the same
+- ⚠️ Songs that use the new things need this version. In an older one they sound different or don't open
+
+<p align="center"><img src="art/beats.png" alt="The Library with 29 free beats" width="80%"></p>
+
+<p align="center"><img src="art/moves.png" alt="Making an effect change on one word" width="80%"></p>
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.9.9
 🔧 **A big bug fix update for the whole app.**
 
 - 🛟 If Wavebooth crashes and gets your song back, Save goes to that song again, so you don't end up with two
@@ -42,9 +67,6 @@ When there is a new version, the app shows an **Update** button.
 - 📊 Exporting one track shows how far along it is, and you can cancel it
 - 🔧 Plus a bunch of smaller fixes
 - 💾 Your old songs open and sound the same
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.9.8
 🥁 **The Splitter now pulls a song apart into 7 parts, with the drums split up too.**
@@ -347,6 +369,8 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record your voice,
 
 **And there's more:**
 
+- 🎵 **Start from 29 free beats**, with loops and sounds to add
+- 🕘 **Go back** to how your song was earlier
 - 🏠 **Find every song** on one home screen, with a page for each one
 - 🎭 **Change your voice** with 8 voices, from deep to demon to high
 - 📥 **Bring in a song** with every track lined up, from BandLab or another app
