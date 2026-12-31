@@ -20,7 +20,7 @@ When there is a new version, the app shows an **Update** button.
 
 **Good to know:**
 
-- 🌐 The app only goes online to check for updates, and to download the Splitter the first time you use it
+- 🌐 The app only goes online to check for updates, to download the Splitter the first time you use it, and to send a problem report when you press Send
 - 🎙️ Your recordings stay on your computer. Nothing you make gets uploaded
 - 🗑️ Changed your mind? Uninstall it like any other app, in Windows Settings > Apps
 
@@ -28,7 +28,21 @@ When there is a new version, the app shows an **Update** button.
 
 ## 🆕 What's new
 
-### 🚀 0.9.10
+### 🚩 0.9.11
+🚩 **Something not working? Now you can tell us right from the app.**
+
+- 🚩 New: Report a problem. Click ☰, or look on the left of the home screen. Type what went wrong and press Send. You don't need an account
+- 👀 You see everything before it's sent, and you can change it. Your songs and recordings are never sent
+- 🐙 Have a GitHub account? You can post it here instead, where everyone can read it
+- 🔔 When a new version is out, Wavebooth asks if you want to update when you open it. Pick Update now or Later
+- 🔄 You can also check for updates from the home screen. The button is on the left, under Settings
+- 🏠 Click the Wavebooth name at the top of the studio to go back to your songs
+- 📄 The terms and privacy text now covers problem reports
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.9.10
 🚀 **Seven new things at once: free beats, a beat that makes room for your voice, song versions and more.**
 
 - 🕘 Song versions: go back to how your song was earlier today or on another day, even if you deleted a take since. Click ☰, then Song versions
@@ -49,9 +63,6 @@ When there is a new version, the app shows an **Update** button.
 <p align="center"><img src="art/beats.png" alt="The Library with 29 free beats" width="80%"></p>
 
 <p align="center"><img src="art/moves.png" alt="Making an effect change on one word" width="80%"></p>
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.9.9
 🔧 **A big bug fix update for the whole app.**
@@ -382,7 +393,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record your voice,
 📦 The update files, `update.json`, `latest.json` and the `models` folder are for the app itself. You do not need to download them. One update file keeps an old name, because older copies of the app only look for that one. Earlier updates are in [old-versions](old-versions).
 
 ---
-<sub>**Wavebooth terms and privacy** · Last updated December 29, 2026</sub>
+<sub>**Wavebooth terms and privacy** · Last updated December 30, 2026</sub>
 
 <sub>Wavebooth is a free music studio app for Windows. By installing or using it, you agree to these terms. If you don’t agree, please don’t use the app.</sub>
 
@@ -392,7 +403,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record your voice,
 
 <sub>**No guarantee.** Wavebooth is provided as it is, without any warranty. It may have bugs, and it may not suit every use. Save often and keep backups of anything important. As far as the law allows, the makers of Wavebooth are not responsible for lost work, lost money or other damage that comes from using the app or not being able to use it. Some places don’t allow these limits, so parts of this section may not apply to you.</sub>
 
-<sub>**Privacy.** There is no account, and Wavebooth does not collect your name, email, songs or usage. Your songs, recordings and projects stay on your computer. The Splitter also runs on your computer. On a graphics card it uses Microsoft’s DirectML, which may send diagnostic data to Microsoft depending on your Windows settings. The microphone is used when you record, monitor your voice, test your input level, measure your headphone delay or use the tuner, and for a moment when Settings lists your devices. The app goes online for two things: checking for updates each time it starts and installing them if you say yes, and downloading the Splitter the first time you use it. Those downloads come from GitHub. Like any website, GitHub can see your internet address. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) covers that. If you uninstall Wavebooth, your songs, settings and unsaved recordings stay on your computer until you delete them.</sub>
+<sub>**Privacy.** There is no account, and Wavebooth does not collect your name, email, songs or usage. Your songs, recordings and projects stay on your computer. The Splitter also runs on your computer. On a graphics card it uses Microsoft’s DirectML, which may send diagnostic data to Microsoft depending on your Windows settings. The microphone is used when you record, monitor your voice, test your input level, measure your headphone delay or use the tuner, and for a moment when Settings lists your devices. The app goes online for three things: checking for updates each time it starts and installing them if you say yes, downloading the Splitter the first time you use it, and sending a problem report when you press Send. The downloads come from GitHub. Like any website, GitHub can see your internet address. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) covers that. If you report a problem, you see everything before it goes out and can change it: what you typed, the version of Wavebooth and Windows, and recent error messages. Your songs and recordings are never part of it. Send goes to the maker of Wavebooth through Google Forms, and [Google’s privacy policy](https://policies.google.com/privacy) covers that. Post on GitHub opens your browser instead, and what you post there is public. If you uninstall Wavebooth, your songs, settings and unsaved recordings stay on your computer until you delete them.</sub>
 
 <sub>**Other companies’ names.** FL Studio is a trademark of Image-Line, and Auto-Tune is a trademark of Antares. Panagement is by Auburn Sounds and Finisher NEO is by UJAM. Other product names belong to their owners. Wavebooth is independent and is not made, approved or supported by any of these companies or by NoiseAsh. Effects loaded from FL Studio presets are our own versions and may sound different from the originals.</sub>
 
@@ -400,4 +411,4 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record your voice,
 
 <sub>**Changes.** These terms can change when the app changes. The newest version is always on this page, with its date at the top.</sub>
 
-<sub>**Contact.** Questions, or think something in the app belongs to you? [Open an issue](https://github.com/Alexrecords/WaveBooth/issues). We’ll look into it and fix or remove it if needed.</sub>
+<sub>**Contact.** Questions, or think something in the app belongs to you? Use Report a problem in the app’s ☰ menu, or [open an issue](https://github.com/Alexrecords/WaveBooth/issues). We’ll look into it and fix or remove it if needed.</sub>
