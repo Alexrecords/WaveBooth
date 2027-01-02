@@ -2,15 +2,30 @@
 
 <p align="center"><a href="https://github.com/Alexrecords/WaveBooth/raw/main/Wavebooth-Setup.exe"><img src="art/download.svg" alt="Download Wavebooth for Windows" width="380"></a></p>
 
+<p align="center">🐧 On Linux? <a href="https://github.com/Alexrecords/WaveBooth/raw/main/Wavebooth-Linux.deb">Get the Linux version</a></p>
+
 <p align="center">🆓 Nothing locked &nbsp;·&nbsp; 👤 No account &nbsp;·&nbsp; 🔒 Your songs stay on your PC</p>
 
+<a id="download"></a>
+
 ## 🚀 Get it
+
+### 🪟 Windows
 
 1. ⬇️ [Download `Wavebooth-Setup.exe`](https://github.com/Alexrecords/WaveBooth/raw/main/Wavebooth-Setup.exe) (about 100 MB, for 64-bit Windows 10 or 11).
 2. 🖱️ Open it and follow the steps. Already have Wavebooth? Close it first.
 3. 🎓 Start the tutorial, or just drag in a beat.
 
 When there is a new version, the app shows an **Update** button.
+
+### 🐧 Linux
+
+For 64-bit Intel and AMD computers.
+
+- **Ubuntu, Linux Mint or Debian:** [download `Wavebooth-Linux.deb`](https://github.com/Alexrecords/WaveBooth/raw/main/Wavebooth-Linux.deb) (about 95 MB), open it with your app installer and press Install.
+- **Other Linux systems:** [download `Wavebooth-Linux.tar.xz`](https://github.com/Alexrecords/WaveBooth/raw/main/Wavebooth-Linux.tar.xz) (about 95 MB), unpack it and open the file called `wavebooth` in the folder.
+
+The Linux version is new and hasn't been tried on many computers yet. If something doesn't work, [tell us here](https://github.com/Alexrecords/WaveBooth/issues). Your own plugins and M4A export only work on Windows for now. When there is a new version, the **Update** button opens this page, and you download it here again.
 
 ### 🛡️ What Windows might say
 
@@ -22,13 +37,28 @@ When there is a new version, the app shows an **Update** button.
 
 - 🌐 The app only goes online to check for updates, to download the Splitter the first time you use it, to get a spelling dictionary, to send a problem report when you press Send, and to work on a song with a friend when you ask it to
 - 🎙️ Your recordings stay on your computer. Nothing you make gets uploaded. A song only goes to a friend when you send it, straight from your PC to theirs
-- 🗑️ Changed your mind? Uninstall it like any other app, in Windows Settings > Apps
+- 🗑️ Changed your mind? Uninstall it like any other app, in Windows Settings > Apps. On Linux, remove it in your app store, or delete the folder
 
 <p align="center"><img src="art/wave.svg" alt="" width="100%"></p>
 
 ## 🆕 What's new
 
-### 🎛️ 0.9.15
+### 🎤 0.9.16
+🎤 **Vocal Tune is easy to find now, FL Studio presets can come in together, and Wavebooth works on Linux.**
+
+- 🎤 Tuning your voice has its own button at the bottom now: **Vocal Tune**, with one big slider. Left is your own voice, right is fully tuned. It was called Pitch Tune before
+- 🎭 **Voice Changer** has its own button too
+- 🟢 A green dot shows which of the two is on
+- 🎛️ Add several FL Studio presets at once: pick all the presets of one song together, say what each one is for, and Wavebooth sets up the tracks, groups and reverb for you
+- 🎚️ One-Knob Enhancer on mode D sounds closer to FL Studio. Songs that use mode D will sound a little different, mostly softer
+- 🐧 Wavebooth works on Linux now
+- 🔌 Your own plugins and M4A export are only in the Windows version for now
+- 📄 The terms now say Windows and Linux
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.9.15
 🎛️ **FL Studio presets and projects come in much closer to FL now, and the whole app was checked for bugs again.**
 
 - 📂 Projects from FL Studio 25 and 26 open now. Before, they didn’t open at all
@@ -47,9 +77,6 @@ When there is a new version, the app shows an **Update** button.
 - 🩹 A damaged preset now tells you what is wrong in plain words, and the rest of it still comes in
 - 🔧 If you change the scale or add a plugin while “Describe a sound” is still working, your effects no longer get mixed up
 - 💾 Your old songs open and sound the same
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.9.14
 🔧 **A bug fix update. The whole app was tested again in every strange way we could think of, and these things are fixed.**
@@ -435,9 +462,9 @@ When there is a new version, the app shows an **Update** button.
 
 ## 👋 Welcome in
 
-Wavebooth is a free music studio for Windows. Drag in a beat, record your voice, make your own drums and finish the whole song in one app. Never made a song before? A built-in tutorial walks you through your first one.
+Wavebooth is a free music studio for Windows and Linux. Drag in a beat, record your voice, make your own drums and finish the whole song in one app. Never made a song before? A built-in tutorial walks you through your first one.
 
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/app.png"><img src="art/app.webp" alt="Wavebooth playing a song, with Pitch Tune, the drum machine, the piano roll and the effects opening one by one" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/app.png"><img src="art/app.webp" alt="Wavebooth playing a song, with Vocal Tune, the drum machine, the piano roll and the effects opening one by one" width="100%"></picture></p>
 
 <p align="center"><sub>☝️ This is the real app playing a song.</sub></p>
 
@@ -447,7 +474,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record your voice,
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="art/tune.png" alt="The Pitch Tune panel" width="100%"><br><b>🎤 Tune your voice</b><br>24 styles, from a light touch to full robot</td>
+<td width="50%" align="center"><img src="art/tune.png" alt="The Vocal Tune panel" width="100%"><br><b>🎤 Tune your voice</b><br>24 styles, from a light touch to full robot</td>
 <td width="50%" align="center"><img src="art/drums.png" alt="The drum machine" width="100%"><br><b>🥁 Make beats</b><br>Drum machine with 14 kits</td>
 </tr>
 <tr>
@@ -469,7 +496,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record your voice,
 - 📥 **Bring in a song** with every track lined up, from BandLab or another app
 - 📂 **Open FL Studio projects** and presets, and get close to the sound you love
 - 🤝 **Make songs with friends**: send a link and get their part back
-- 🔌 **Use your own plugins** and hear them in your song
+- 🔌 **Use your own plugins** and hear them in your song (Windows)
 - 🎸 **Plug in** a guitar or bass and play through an amp
 - 💿 **Master and export** as WAV, FLAC, MP3, M4A, stems or MIDI
 
@@ -477,9 +504,9 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record your voice,
 📦 The update files, `update.json`, `latest.json` and the `models` folder are for the app itself. You do not need to download them. One update file keeps an old name, because older copies of the app only look for that one. Earlier updates are in [old-versions](old-versions).
 
 ---
-<sub>**Wavebooth terms and privacy** · Last updated December 31, 2026</sub>
+<sub>**Wavebooth terms and privacy** · Last updated January 2, 2027</sub>
 
-<sub>Wavebooth is a free music studio app for Windows. By installing or using it, you agree to these terms. If you don’t agree, please don’t use the app.</sub>
+<sub>Wavebooth is a free music studio app for Windows and Linux. By installing or using it, you agree to these terms. If you don’t agree, please don’t use the app.</sub>
 
 <sub>**Using the app.** Wavebooth is free for personal and commercial music. You own the music you make with it. We claim no rights to your songs, recordings or projects. You may share the official download link. Please don’t sell the app, or share a changed copy under the Wavebooth name. Parts of the app made by others have their own licenses. Those licenses come first for those parts, including any right to change or study them.</sub>
 
@@ -487,7 +514,7 @@ Wavebooth is a free music studio for Windows. Drag in a beat, record your voice,
 
 <sub>**No guarantee.** Wavebooth is provided as it is, without any warranty. It may have bugs, and it may not suit every use. Save often and keep backups of anything important. As far as the law allows, the makers of Wavebooth are not responsible for lost work, lost money or other damage that comes from using the app or not being able to use it. Some places don’t allow these limits, so parts of this section may not apply to you.</sub>
 
-<sub>**Privacy.** There is no account, and Wavebooth does not collect your name, email, songs or usage. Your songs, recordings and projects stay on your computer, unless you send a song to a friend yourself. The Splitter also runs on your computer. On a graphics card it uses Microsoft’s DirectML, which may send diagnostic data to Microsoft depending on your Windows settings. The microphone is used when you record, monitor your voice, test your input level, measure your headphone delay or use the tuner, and for a moment when Settings lists your devices. The app goes online for five things: checking for updates each time it starts and installing them if you say yes, downloading the Splitter the first time you use it, downloading a spelling dictionary, sending a problem report when you press Send, and working on a song with a friend when you turn a link on or join one. Updates and the Splitter come from GitHub. Like any website, GitHub can see your internet address. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) covers that. A picture of a BandLab preset that you paste is read on your own computer and not sent or kept. The dictionary comes from Google, which can see your internet address too. What you type is not sent for spell checking. If you report a problem, you see everything before it goes out and can change it: what you typed, the version of Wavebooth and Windows, and recent error messages. Your songs and recordings are never part of it. Please leave out private details, like passwords, addresses or full names. Send goes to the maker of Wavebooth through Google Forms, and [Google’s privacy policy](https://policies.google.com/privacy) covers that. We keep those reports only as long as we need them to fix problems, then delete them. They don’t have your name on them, so to have one deleted sooner, send another report that says roughly when you sent it and what it was about. Post on GitHub opens your browser instead, and what you post there is public. When you work on a song with a friend, the song goes straight from one computer to the other, encrypted. It is not stored anywhere in between, and nobody gets it before you say yes. You and your friend can see each other’s internet address, and your friend sees the name you type. To find each other, both computers leave short locked notes on free public servers run by others (nos.lol, relay.primal.net, relay.snort.social, nostr.bitcoiner.social, nostr.azzamo.net and yabu.me), and ask Google and Cloudflare what their own internet address is. Those servers can see your internet address, when you use them, and that two computers use the same meeting place. They can’t read the notes, and they never get your name, the song, its title or the link. Anyone who has the link can ask to join, so only send it to people you trust. Once a friend has a copy of your song, we can’t take it back. If you uninstall Wavebooth, your songs, settings and unsaved recordings stay on your computer until you delete them.</sub>
+<sub>**Privacy.** There is no account, and Wavebooth does not collect your name, email, songs or usage. Your songs, recordings and projects stay on your computer, unless you send a song to a friend yourself. The Splitter also runs on your computer. On a graphics card it uses Microsoft’s DirectML, which may send diagnostic data to Microsoft depending on your Windows settings. The microphone is used when you record, monitor your voice, test your input level, measure your headphone delay or use the tuner, and for a moment when Settings lists your devices. The app goes online for five things: checking for updates each time it starts and installing them if you say yes, downloading the Splitter the first time you use it, downloading a spelling dictionary, sending a problem report when you press Send, and working on a song with a friend when you turn a link on or join one. Updates and the Splitter come from GitHub. Like any website, GitHub can see your internet address. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) covers that. A picture of a BandLab preset that you paste is read on your own computer and not sent or kept. The dictionary comes from Google, which can see your internet address too. What you type is not sent for spell checking. If you report a problem, you see everything before it goes out and can change it: what you typed, the version of Wavebooth and your system, and recent error messages. Your songs and recordings are never part of it. Please leave out private details, like passwords, addresses or full names. Send goes to the maker of Wavebooth through Google Forms, and [Google’s privacy policy](https://policies.google.com/privacy) covers that. We keep those reports only as long as we need them to fix problems, then delete them. They don’t have your name on them, so to have one deleted sooner, send another report that says roughly when you sent it and what it was about. Post on GitHub opens your browser instead, and what you post there is public. When you work on a song with a friend, the song goes straight from one computer to the other, encrypted. It is not stored anywhere in between, and nobody gets it before you say yes. You and your friend can see each other’s internet address, and your friend sees the name you type. To find each other, both computers leave short locked notes on free public servers run by others (nos.lol, relay.primal.net, relay.snort.social, nostr.bitcoiner.social, nostr.azzamo.net and yabu.me), and ask Google and Cloudflare what their own internet address is. Those servers can see your internet address, when you use them, and that two computers use the same meeting place. They can’t read the notes, and they never get your name, the song, its title or the link. Anyone who has the link can ask to join, so only send it to people you trust. Once a friend has a copy of your song, we can’t take it back. If you uninstall Wavebooth, your songs, settings and unsaved recordings stay on your computer until you delete them.</sub>
 
 <sub>**Other companies’ names.** FL Studio is a trademark of Image-Line, Auto-Tune is a trademark of Antares, BandLab is a trademark of BandLab Technologies, and TR-808 is a trademark of Roland. Our 808 sounds are made by our own code. Panagement is by Auburn Sounds and Finisher NEO is by UJAM. Other product names belong to their owners. Wavebooth is independent and is not made, approved or supported by any of these companies or by NoiseAsh. Effects loaded from FL Studio presets and projects, or copied from BandLab presets, are our own versions and may sound different from the originals.</sub>
 
