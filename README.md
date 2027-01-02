@@ -28,7 +28,31 @@ When there is a new version, the app shows an **Update** button.
 
 ## 🆕 What's new
 
-### 🎉 0.9.13
+### 🔧 0.9.14
+🔧 **A bug fix update. The whole app was tested again in every strange way we could think of, and these things are fixed.**
+
+- 🎹 Shortcuts work on every keyboard. On a German or French keyboard, Ctrl+Z and the others now go by the letter on the key
+- 🗂️ Damaged sound files no longer silence your song. Broken or cut-off WAV and AIFF files open with the part that still works
+- 🎼 MIDI files that are damaged, very big or have a strange tempo open normally instead of freezing the app
+- 🎵 Notes that never end in a MIDI file are kept, instead of left out
+- 📂 Opening or dropping another song while Wavebooth is busy, like exporting, waits until that is done
+- 🛟 If a song file is damaged, the song you had open stays as it was
+- 🖱️ Ctrl+Z, Delete and S wait until you let go of the mouse, so a clip you are dragging can’t get messed up
+- 👆 Double-clicking Export makes one file, not two
+- 🎙️ Recording in stereo: the clipping and silence warnings listen to both sides, and so does the wave you see while recording
+- 👥 Harmonies and split parts keep the same Sends as the track they came from
+- 🎢 Notes that slide, from FL Studio songs, still slide right after you split them or press play halfway
+- 📋 Pasted notes always end up inside the clip, and the clip grows when it needs to
+- 🎶 Moving a chord or melody to the edge of the editor keeps its shape, and very low or high notes no longer disappear
+- 🔇 Merging clips leaves muted ones out, so they don’t suddenly play
+- 🎚️ Moving a slider with the arrow keys can be undone
+- 🏷️ A song with a very long name can be exported
+- 💾 Your old songs open and sound the same
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.9.13
 🎉 **The biggest update so far. Open FL Studio projects, make songs with friends, use your own plugins and much more.**
 
 - 📂 Open a whole FL Studio project: drop the .flp (or the zipped version) on Wavebooth, and the tracks, clips, notes, tempo, mixer and effects come in. A window tells you what is different
@@ -52,9 +76,6 @@ When there is a new version, the app shows an **Update** button.
 - 📈 A volume line sounds the same when you press play in the middle of it
 - 📄 The terms and privacy text now cover working with friends, your own plugins and the new export formats
 - 💾 Your old songs open and sound the same
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.9.12
 🔧 **A bug fix update. The whole app was checked, and these things are fixed.**
