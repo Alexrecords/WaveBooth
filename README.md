@@ -28,7 +28,30 @@ When there is a new version, the app shows an **Update** button.
 
 ## 🆕 What's new
 
-### 🔧 0.9.14
+### 🎛️ 0.9.15
+🎛️ **FL Studio presets and projects come in much closer to FL now, and the whole app was checked for bugs again.**
+
+- 📂 Projects from FL Studio 25 and 26 open now. Before, they didn’t open at all
+- 🕰️ Projects and presets from old FL versions (9 to 11) keep their effects and their automation
+- 🔌 FL presets use your own plugins. If you have the plugin on your PC (a newer 64-bit one), it plays with the knobs from the preset
+- 🧩 Presets made with Patcher open now
+- 🥁 Gross Beat presets come in with their own stutters, half speed, gates and stops
+- 🤖 Vocodex and Fruity Vocoder presets come in. In an FL project, the vocoder finds the track it should make talk
+- 📈 Maximus and WaveShaper presets come in with their own curves
+- 🎚️ Knobs from Limiter, Delay 3, Reeverb 2, Parametric EQ 2, Balance and the stereo effects are read better
+- 〰️ Frequency Splitter and Frequency Shifter work too
+- 📉 Automation from FL projects stops at the right lowest and highest point
+- 📋 After you add a preset you see what plays what, and what is missing
+- ✨ 5 new effects for any track: Beat Patterns, Vocoder, Frequency Shifter, Three-Band Mixer and Drawn-Curve Maximizer
+- ↔️ New knobs: Echo width on Studio Reverb and Echo filter on Filtered Delay
+- 🩹 A damaged preset now tells you what is wrong in plain words, and the rest of it still comes in
+- 🔧 If you change the scale or add a plugin while “Describe a sound” is still working, your effects no longer get mixed up
+- 💾 Your old songs open and sound the same
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.9.14
 🔧 **A bug fix update. The whole app was tested again in every strange way we could think of, and these things are fixed.**
 
 - 🎹 Shortcuts work on every keyboard. On a German or French keyboard, Ctrl+Z and the others now go by the letter on the key
@@ -48,9 +71,6 @@ When there is a new version, the app shows an **Update** button.
 - 🎚️ Moving a slider with the arrow keys can be undone
 - 🏷️ A song with a very long name can be exported
 - 💾 Your old songs open and sound the same
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.9.13
 🎉 **The biggest update so far. Open FL Studio projects, make songs with friends, use your own plugins and much more.**
